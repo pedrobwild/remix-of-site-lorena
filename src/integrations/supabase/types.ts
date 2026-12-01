@@ -23,6 +23,7 @@ export type Database = {
           notice_version: string
           visitor_key: string
         }
+        ComputedFields: never
         Insert: {
           advertising: boolean
           choice: string
@@ -48,6 +49,7 @@ export type Database = {
           role: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           email: string
@@ -91,6 +93,7 @@ export type Database = {
           value: Json | null
           visitor_id: string | null
         }
+        ComputedFields: never
         Insert: {
           browser?: string | null
           country?: string | null
@@ -151,7 +154,7 @@ export type Database = {
       }
       assistant_kb: {
         Row: {
-          acoes: Json
+          acoes: NonNullable<Json>
           ativo: boolean
           exemplos: string[]
           gatilhos: string[]
@@ -168,8 +171,9 @@ export type Database = {
           tema: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
-          acoes?: Json
+          acoes?: NonNullable<Json>
           ativo?: boolean
           exemplos?: string[]
           gatilhos?: string[]
@@ -187,7 +191,7 @@ export type Database = {
           updated_at?: string
         }
         Update: {
-          acoes?: Json
+          acoes?: NonNullable<Json>
           ativo?: boolean
           exemplos?: string[]
           gatilhos?: string[]
@@ -225,6 +229,7 @@ export type Database = {
           tema: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           acoes?: Json | null
           ativo?: boolean | null
@@ -270,6 +275,7 @@ export type Database = {
           path: string | null
           pergunta: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -293,7 +299,7 @@ export type Database = {
           cover_image: string | null
           created_at: string
           excerpt: string | null
-          faq: Json
+          faq: NonNullable<Json>
           featured: boolean
           focus_keyword: string | null
           id: string
@@ -308,6 +314,7 @@ export type Database = {
           updated_at: string
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string
           body?: string
@@ -316,7 +323,7 @@ export type Database = {
           cover_image?: string | null
           created_at?: string
           excerpt?: string | null
-          faq?: Json
+          faq?: NonNullable<Json>
           featured?: boolean
           focus_keyword?: string | null
           id?: string
@@ -339,7 +346,7 @@ export type Database = {
           cover_image?: string | null
           created_at?: string
           excerpt?: string | null
-          faq?: Json
+          faq?: NonNullable<Json>
           featured?: boolean
           focus_keyword?: string | null
           id?: string
@@ -380,6 +387,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -452,6 +460,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -524,6 +533,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -596,6 +606,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -668,6 +679,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -740,6 +752,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -812,6 +825,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -884,6 +898,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -956,6 +971,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -1013,7 +1029,7 @@ export type Database = {
           cover_image: string | null
           created_at: string
           excerpt: string | null
-          faq: Json
+          faq: NonNullable<Json>
           featured: boolean
           focus_keyword: string | null
           id: string
@@ -1028,6 +1044,7 @@ export type Database = {
           updated_at: string
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string
           body?: string
@@ -1036,7 +1053,7 @@ export type Database = {
           cover_image?: string | null
           created_at?: string
           excerpt?: string | null
-          faq?: Json
+          faq?: NonNullable<Json>
           featured?: boolean
           focus_keyword?: string | null
           id?: string
@@ -1059,7 +1076,7 @@ export type Database = {
           cover_image?: string | null
           created_at?: string
           excerpt?: string | null
-          faq?: Json
+          faq?: NonNullable<Json>
           featured?: boolean
           focus_keyword?: string | null
           id?: string
@@ -1100,6 +1117,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -1172,6 +1190,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -1244,6 +1263,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -1316,6 +1336,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -1388,6 +1409,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -1460,6 +1482,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -1532,6 +1555,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -1604,6 +1628,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -1661,6 +1686,7 @@ export type Database = {
           slug: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           content_updated_at?: string | null
           featured?: boolean | null
@@ -1703,6 +1729,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -1775,6 +1802,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -1847,6 +1875,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -1919,6 +1948,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -1991,6 +2021,7 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -2063,6 +2094,434 @@ export type Database = {
           updated_at: string | null
           youtube_video_id: string | null
         }
+        ComputedFields: never
+        Insert: {
+          author?: string | null
+          body?: string | null
+          category?: string | null
+          content_updated_at?: string | null
+          cover_image?: string | null
+          created_at?: string | null
+          excerpt?: string | null
+          faq?: Json | null
+          featured?: boolean | null
+          focus_keyword?: string | null
+          id?: string | null
+          meta_description?: string | null
+          meta_title?: string | null
+          og_image?: string | null
+          published?: boolean | null
+          published_at?: string | null
+          reading_time?: number | null
+          slug?: string | null
+          title?: string | null
+          updated_at?: string | null
+          youtube_video_id?: string | null
+        }
+        Update: {
+          author?: string | null
+          body?: string | null
+          category?: string | null
+          content_updated_at?: string | null
+          cover_image?: string | null
+          created_at?: string | null
+          excerpt?: string | null
+          faq?: Json | null
+          featured?: boolean | null
+          focus_keyword?: string | null
+          id?: string | null
+          meta_description?: string | null
+          meta_title?: string | null
+          og_image?: string | null
+          published?: boolean | null
+          published_at?: string | null
+          reading_time?: number | null
+          slug?: string | null
+          title?: string | null
+          updated_at?: string | null
+          youtube_video_id?: string | null
+        }
+        Relationships: []
+      }
+      bewild_posts_backup_20261127_corretores_v1: {
+        Row: {
+          body: string | null
+          content_updated_at: string | null
+          copiado_em: string | null
+          faq: Json | null
+          id: string | null
+          reading_time: number | null
+          slug: string | null
+          updated_at: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          body?: string | null
+          content_updated_at?: string | null
+          copiado_em?: string | null
+          faq?: Json | null
+          id?: string | null
+          reading_time?: number | null
+          slug?: string | null
+          updated_at?: string | null
+        }
+        Update: {
+          body?: string | null
+          content_updated_at?: string | null
+          copiado_em?: string | null
+          faq?: Json | null
+          id?: string | null
+          reading_time?: number | null
+          slug?: string | null
+          updated_at?: string | null
+        }
+        Relationships: []
+      }
+      bewild_posts_backup_20261127_link_corretores: {
+        Row: {
+          body: string | null
+          content_updated_at: string | null
+          copiado_em: string | null
+          id: string | null
+          slug: string | null
+          updated_at: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          body?: string | null
+          content_updated_at?: string | null
+          copiado_em?: string | null
+          id?: string | null
+          slug?: string | null
+          updated_at?: string | null
+        }
+        Update: {
+          body?: string | null
+          content_updated_at?: string | null
+          copiado_em?: string | null
+          id?: string | null
+          slug?: string | null
+          updated_at?: string | null
+        }
+        Relationships: []
+      }
+      bewild_posts_backup_20261127_titulos: {
+        Row: {
+          author: string | null
+          body: string | null
+          category: string | null
+          content_updated_at: string | null
+          cover_image: string | null
+          created_at: string | null
+          excerpt: string | null
+          faq: Json | null
+          featured: boolean | null
+          focus_keyword: string | null
+          id: string | null
+          meta_description: string | null
+          meta_title: string | null
+          og_image: string | null
+          published: boolean | null
+          published_at: string | null
+          reading_time: number | null
+          slug: string | null
+          title: string | null
+          updated_at: string | null
+          youtube_video_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          author?: string | null
+          body?: string | null
+          category?: string | null
+          content_updated_at?: string | null
+          cover_image?: string | null
+          created_at?: string | null
+          excerpt?: string | null
+          faq?: Json | null
+          featured?: boolean | null
+          focus_keyword?: string | null
+          id?: string | null
+          meta_description?: string | null
+          meta_title?: string | null
+          og_image?: string | null
+          published?: boolean | null
+          published_at?: string | null
+          reading_time?: number | null
+          slug?: string | null
+          title?: string | null
+          updated_at?: string | null
+          youtube_video_id?: string | null
+        }
+        Update: {
+          author?: string | null
+          body?: string | null
+          category?: string | null
+          content_updated_at?: string | null
+          cover_image?: string | null
+          created_at?: string | null
+          excerpt?: string | null
+          faq?: Json | null
+          featured?: boolean | null
+          focus_keyword?: string | null
+          id?: string | null
+          meta_description?: string | null
+          meta_title?: string | null
+          og_image?: string | null
+          published?: boolean | null
+          published_at?: string | null
+          reading_time?: number | null
+          slug?: string | null
+          title?: string | null
+          updated_at?: string | null
+          youtube_video_id?: string | null
+        }
+        Relationships: []
+      }
+      bewild_posts_backup_20261129_flip_custo_medido: {
+        Row: {
+          author: string | null
+          body: string | null
+          category: string | null
+          content_updated_at: string | null
+          cover_image: string | null
+          created_at: string | null
+          excerpt: string | null
+          faq: Json | null
+          featured: boolean | null
+          focus_keyword: string | null
+          id: string | null
+          meta_description: string | null
+          meta_title: string | null
+          og_image: string | null
+          published: boolean | null
+          published_at: string | null
+          reading_time: number | null
+          slug: string | null
+          title: string | null
+          updated_at: string | null
+          youtube_video_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          author?: string | null
+          body?: string | null
+          category?: string | null
+          content_updated_at?: string | null
+          cover_image?: string | null
+          created_at?: string | null
+          excerpt?: string | null
+          faq?: Json | null
+          featured?: boolean | null
+          focus_keyword?: string | null
+          id?: string | null
+          meta_description?: string | null
+          meta_title?: string | null
+          og_image?: string | null
+          published?: boolean | null
+          published_at?: string | null
+          reading_time?: number | null
+          slug?: string | null
+          title?: string | null
+          updated_at?: string | null
+          youtube_video_id?: string | null
+        }
+        Update: {
+          author?: string | null
+          body?: string | null
+          category?: string | null
+          content_updated_at?: string | null
+          cover_image?: string | null
+          created_at?: string | null
+          excerpt?: string | null
+          faq?: Json | null
+          featured?: boolean | null
+          focus_keyword?: string | null
+          id?: string | null
+          meta_description?: string | null
+          meta_title?: string | null
+          og_image?: string | null
+          published?: boolean | null
+          published_at?: string | null
+          reading_time?: number | null
+          slug?: string | null
+          title?: string | null
+          updated_at?: string | null
+          youtube_video_id?: string | null
+        }
+        Relationships: []
+      }
+      bewild_posts_backup_20261129_flip_figuras: {
+        Row: {
+          author: string | null
+          body: string | null
+          category: string | null
+          content_updated_at: string | null
+          cover_image: string | null
+          created_at: string | null
+          excerpt: string | null
+          faq: Json | null
+          featured: boolean | null
+          focus_keyword: string | null
+          id: string | null
+          meta_description: string | null
+          meta_title: string | null
+          og_image: string | null
+          published: boolean | null
+          published_at: string | null
+          reading_time: number | null
+          slug: string | null
+          title: string | null
+          updated_at: string | null
+          youtube_video_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          author?: string | null
+          body?: string | null
+          category?: string | null
+          content_updated_at?: string | null
+          cover_image?: string | null
+          created_at?: string | null
+          excerpt?: string | null
+          faq?: Json | null
+          featured?: boolean | null
+          focus_keyword?: string | null
+          id?: string | null
+          meta_description?: string | null
+          meta_title?: string | null
+          og_image?: string | null
+          published?: boolean | null
+          published_at?: string | null
+          reading_time?: number | null
+          slug?: string | null
+          title?: string | null
+          updated_at?: string | null
+          youtube_video_id?: string | null
+        }
+        Update: {
+          author?: string | null
+          body?: string | null
+          category?: string | null
+          content_updated_at?: string | null
+          cover_image?: string | null
+          created_at?: string | null
+          excerpt?: string | null
+          faq?: Json | null
+          featured?: boolean | null
+          focus_keyword?: string | null
+          id?: string | null
+          meta_description?: string | null
+          meta_title?: string | null
+          og_image?: string | null
+          published?: boolean | null
+          published_at?: string | null
+          reading_time?: number | null
+          slug?: string | null
+          title?: string | null
+          updated_at?: string | null
+          youtube_video_id?: string | null
+        }
+        Relationships: []
+      }
+      bewild_posts_backup_20261129_flip_revisao_estrutura: {
+        Row: {
+          author: string | null
+          body: string | null
+          category: string | null
+          content_updated_at: string | null
+          cover_image: string | null
+          created_at: string | null
+          excerpt: string | null
+          faq: Json | null
+          featured: boolean | null
+          focus_keyword: string | null
+          id: string | null
+          meta_description: string | null
+          meta_title: string | null
+          og_image: string | null
+          published: boolean | null
+          published_at: string | null
+          reading_time: number | null
+          slug: string | null
+          title: string | null
+          updated_at: string | null
+          youtube_video_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          author?: string | null
+          body?: string | null
+          category?: string | null
+          content_updated_at?: string | null
+          cover_image?: string | null
+          created_at?: string | null
+          excerpt?: string | null
+          faq?: Json | null
+          featured?: boolean | null
+          focus_keyword?: string | null
+          id?: string | null
+          meta_description?: string | null
+          meta_title?: string | null
+          og_image?: string | null
+          published?: boolean | null
+          published_at?: string | null
+          reading_time?: number | null
+          slug?: string | null
+          title?: string | null
+          updated_at?: string | null
+          youtube_video_id?: string | null
+        }
+        Update: {
+          author?: string | null
+          body?: string | null
+          category?: string | null
+          content_updated_at?: string | null
+          cover_image?: string | null
+          created_at?: string | null
+          excerpt?: string | null
+          faq?: Json | null
+          featured?: boolean | null
+          focus_keyword?: string | null
+          id?: string | null
+          meta_description?: string | null
+          meta_title?: string | null
+          og_image?: string | null
+          published?: boolean | null
+          published_at?: string | null
+          reading_time?: number | null
+          slug?: string | null
+          title?: string | null
+          updated_at?: string | null
+          youtube_video_id?: string | null
+        }
+        Relationships: []
+      }
+      bewild_posts_backup_20261129_links_flip: {
+        Row: {
+          author: string | null
+          body: string | null
+          category: string | null
+          content_updated_at: string | null
+          cover_image: string | null
+          created_at: string | null
+          excerpt: string | null
+          faq: Json | null
+          featured: boolean | null
+          focus_keyword: string | null
+          id: string | null
+          meta_description: string | null
+          meta_title: string | null
+          og_image: string | null
+          published: boolean | null
+          published_at: string | null
+          reading_time: number | null
+          slug: string | null
+          title: string | null
+          updated_at: string | null
+          youtube_video_id: string | null
+        }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string | null
@@ -2119,6 +2578,7 @@ export type Database = {
           slug: string
           src_sha: string | null
         }
+        ComputedFields: never
         Insert: {
           body?: string | null
           created_at?: string | null
@@ -2163,6 +2623,7 @@ export type Database = {
           updated_at: string
           visible: boolean
         }
+        ComputedFields: never
         Insert: {
           author_name?: string | null
           author_role?: string | null
@@ -2234,6 +2695,7 @@ export type Database = {
           stack: string | null
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           app_version?: string | null
           extra?: Json | null
@@ -2288,6 +2750,7 @@ export type Database = {
           utm_source: string | null
           whatsapp: string
         }
+        ComputedFields: never
         Insert: {
           budget_range?: string | null
           created_at?: string
@@ -2342,6 +2805,7 @@ export type Database = {
           key: string
           window_start: string
         }
+        ComputedFields: never
         Insert: {
           hits?: number
           key: string
@@ -2368,6 +2832,7 @@ export type Database = {
           sent_at: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           attempts?: number
           created_at?: string
@@ -2418,6 +2883,7 @@ export type Database = {
           revoked_at: string | null
           use_count: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -2457,6 +2923,7 @@ export type Database = {
           updated_at: string
           website_url: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by: string
@@ -2489,6 +2956,7 @@ export type Database = {
           updated_at: string
           visible: boolean
         }
+        ComputedFields: never
         Insert: {
           answer: string
           created_at?: string
@@ -2526,6 +2994,7 @@ export type Database = {
           state: string
           transaction_id: string
         }
+        ComputedFields: never
         Insert: {
           attempts?: number
           callback_token?: string
@@ -2575,6 +3044,7 @@ export type Database = {
           id: boolean
           qualification_import_disabled: boolean
         }
+        ComputedFields: never
         Insert: {
           activated_at?: string | null
           enabled?: boolean
@@ -2597,6 +3067,7 @@ export type Database = {
           updated_at: string
           url: string
         }
+        ComputedFields: never
         Insert: {
           alt: string
           created_at?: string
@@ -2624,6 +3095,7 @@ export type Database = {
           lead_id: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           detail?: Json | null
@@ -2665,6 +3137,7 @@ export type Database = {
           note: string | null
           to_status: string
         }
+        ComputedFields: never
         Insert: {
           changed_by?: string | null
           changed_by_email?: string | null
@@ -2749,6 +3222,7 @@ export type Database = {
           utm_term: string | null
           whatsapp: string
         }
+        ComputedFields: never
         Insert: {
           area_m2?: number | null
           chaves?: string | null
@@ -2883,6 +3357,7 @@ export type Database = {
           spend: number
           synced_at: string
         }
+        ComputedFields: never
         Insert: {
           account_id: string
           campaign_id: string
@@ -2925,7 +3400,7 @@ export type Database = {
           ad_name: string | null
           adset_id: string | null
           adset_name: string | null
-          answers: Json
+          answers: NonNullable<Json>
           campaign_id: string | null
           campaign_name: string | null
           city: string | null
@@ -2948,12 +3423,13 @@ export type Database = {
           synced_at: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           ad_id?: string | null
           ad_name?: string | null
           adset_id?: string | null
           adset_name?: string | null
-          answers?: Json
+          answers?: NonNullable<Json>
           campaign_id?: string | null
           campaign_name?: string | null
           city?: string | null
@@ -2981,7 +3457,7 @@ export type Database = {
           ad_name?: string | null
           adset_id?: string | null
           adset_name?: string | null
-          answers?: Json
+          answers?: NonNullable<Json>
           campaign_id?: string | null
           campaign_name?: string | null
           city?: string | null
@@ -3008,30 +3484,31 @@ export type Database = {
       }
       meta_sync_state: {
         Row: {
-          cursor: Json
+          cursor: NonNullable<Json>
           key: string
           last_error: string | null
           last_run_at: string | null
           last_success_at: string | null
-          stats: Json
+          stats: NonNullable<Json>
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
-          cursor?: Json
+          cursor?: NonNullable<Json>
           key: string
           last_error?: string | null
           last_run_at?: string | null
           last_success_at?: string | null
-          stats?: Json
+          stats?: NonNullable<Json>
           updated_at?: string
         }
         Update: {
-          cursor?: Json
+          cursor?: NonNullable<Json>
           key?: string
           last_error?: string | null
           last_run_at?: string | null
           last_success_at?: string | null
-          stats?: Json
+          stats?: NonNullable<Json>
           updated_at?: string
         }
         Relationships: []
@@ -3045,11 +3522,12 @@ export type Database = {
           id: string
           idempotency_key: string
           status: string
-          template_data: Json
+          template_data: NonNullable<Json>
           tentativas: number
           teste: boolean
           trilha: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -3058,7 +3536,7 @@ export type Database = {
           id?: string
           idempotency_key: string
           status?: string
-          template_data: Json
+          template_data: NonNullable<Json>
           tentativas?: number
           teste?: boolean
           trilha: string
@@ -3071,7 +3549,7 @@ export type Database = {
           id?: string
           idempotency_key?: string
           status?: string
-          template_data?: Json
+          template_data?: NonNullable<Json>
           tentativas?: number
           teste?: boolean
           trilha?: string
@@ -3088,11 +3566,12 @@ export type Database = {
           quote_role: string | null
           quote_text: string | null
           slug: string
-          stats: Json
-          timeline: Json
+          stats: NonNullable<Json>
+          timeline: NonNullable<Json>
           updated_at: string
           updated_on: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           partner_name: string
@@ -3102,8 +3581,8 @@ export type Database = {
           quote_role?: string | null
           quote_text?: string | null
           slug: string
-          stats?: Json
-          timeline?: Json
+          stats?: NonNullable<Json>
+          timeline?: NonNullable<Json>
           updated_at?: string
           updated_on?: string | null
         }
@@ -3116,8 +3595,8 @@ export type Database = {
           quote_role?: string | null
           quote_text?: string | null
           slug?: string
-          stats?: Json
-          timeline?: Json
+          stats?: NonNullable<Json>
+          timeline?: NonNullable<Json>
           updated_at?: string
           updated_on?: string | null
         }
@@ -3150,6 +3629,7 @@ export type Database = {
           user_agent: string | null
           whatsapp: string
         }
+        ComputedFields: never
         Insert: {
           client_name?: string | null
           commission_amount?: number | null
@@ -3216,11 +3696,14 @@ export type Database = {
           motivo: string
           nome: string
           perfil: string
+          preco: number | null
+          preco_em: string | null
           projeto_slug: string | null
           slug: string
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           ativo?: boolean
           categoria: string
@@ -3232,6 +3715,8 @@ export type Database = {
           motivo?: string
           nome: string
           perfil?: string
+          preco?: number | null
+          preco_em?: string | null
           projeto_slug?: string | null
           slug: string
           sort_order?: number
@@ -3248,6 +3733,8 @@ export type Database = {
           motivo?: string
           nome?: string
           perfil?: string
+          preco?: number | null
+          preco_em?: string | null
           projeto_slug?: string | null
           slug?: string
           sort_order?: number
@@ -3269,6 +3756,7 @@ export type Database = {
           url_md: string | null
           url_sm: string | null
         }
+        ComputedFields: never
         Insert: {
           alt: string
           blur_data_url?: string | null
@@ -3360,6 +3848,7 @@ export type Database = {
           visible: boolean | null
           year: string | null
         }
+        ComputedFields: never
         Insert: {
           after_image_url?: string | null
           area?: string | null
@@ -3525,6 +4014,7 @@ export type Database = {
           visible: boolean | null
           year: string | null
         }
+        ComputedFields: never
         Insert: {
           after_image_url?: string | null
           area?: string | null
@@ -3642,16 +4132,17 @@ export type Database = {
           error: string | null
           payload: Json | null
           refreshed_at: string | null
-          request: Json
+          request: NonNullable<Json>
           site_url: string | null
         }
+        ComputedFields: never
         Insert: {
           attempted_at?: string | null
           cache_key: string
           error?: string | null
           payload?: Json | null
           refreshed_at?: string | null
-          request?: Json
+          request?: NonNullable<Json>
           site_url?: string | null
         }
         Update: {
@@ -3660,7 +4151,7 @@ export type Database = {
           error?: string | null
           payload?: Json | null
           refreshed_at?: string | null
-          request?: Json
+          request?: NonNullable<Json>
           site_url?: string | null
         }
         Relationships: []
@@ -3682,6 +4173,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           first_seen_at?: string
@@ -3725,6 +4217,7 @@ export type Database = {
           notes: string | null
           score: number | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: number
@@ -3754,6 +4247,7 @@ export type Database = {
           source: string
           urls_total: number
         }
+        ComputedFields: never
         Insert: {
           checked?: number
           errors?: number
@@ -3795,6 +4289,7 @@ export type Database = {
           url: string
           verdict: string | null
         }
+        ComputedFields: never
         Insert: {
           acknowledged_at?: string | null
           changed_at?: string | null
@@ -3844,6 +4339,7 @@ export type Database = {
           updated_at: string
           updated_by_email: string | null
         }
+        ComputedFields: never
         Insert: {
           body?: string | null
           citation_model?: string | null
@@ -3871,7 +4367,7 @@ export type Database = {
           address_city: string | null
           address_region: string | null
           address_street: string | null
-          bastidores_seo: Json
+          bastidores_seo: NonNullable<Json>
           bing_site_verification: string | null
           business_founding_year: string | null
           business_opening_hours: string | null
@@ -3905,7 +4401,7 @@ export type Database = {
           linkedin_url: string | null
           meta_capi_test_event_code: string | null
           meta_pixel_id: string | null
-          pages_seo: Json
+          pages_seo: NonNullable<Json>
           pinterest_site_verification: string | null
           pinterest_url: string | null
           seo_author: string | null
@@ -3928,11 +4424,12 @@ export type Database = {
           whatsapp_number: string | null
           yandex_verification: string | null
         }
+        ComputedFields: never
         Insert: {
           address_city?: string | null
           address_region?: string | null
           address_street?: string | null
-          bastidores_seo?: Json
+          bastidores_seo?: NonNullable<Json>
           bing_site_verification?: string | null
           business_founding_year?: string | null
           business_opening_hours?: string | null
@@ -3966,7 +4463,7 @@ export type Database = {
           linkedin_url?: string | null
           meta_capi_test_event_code?: string | null
           meta_pixel_id?: string | null
-          pages_seo?: Json
+          pages_seo?: NonNullable<Json>
           pinterest_site_verification?: string | null
           pinterest_url?: string | null
           seo_author?: string | null
@@ -3993,7 +4490,7 @@ export type Database = {
           address_city?: string | null
           address_region?: string | null
           address_street?: string | null
-          bastidores_seo?: Json
+          bastidores_seo?: NonNullable<Json>
           bing_site_verification?: string | null
           business_founding_year?: string | null
           business_opening_hours?: string | null
@@ -4027,7 +4524,7 @@ export type Database = {
           linkedin_url?: string | null
           meta_capi_test_event_code?: string | null
           meta_pixel_id?: string | null
-          pages_seo?: Json
+          pages_seo?: NonNullable<Json>
           pinterest_site_verification?: string | null
           pinterest_url?: string | null
           seo_author?: string | null
@@ -4069,6 +4566,7 @@ export type Database = {
           target_path: string | null
           term: string | null
         }
+        ComputedFields: never
         Insert: {
           agent?: string | null
           campaign?: string | null
@@ -4112,6 +4610,7 @@ export type Database = {
           events: number | null
           sessions: number | null
         }
+        ComputedFields: never
         Relationships: []
       }
       analytics_sessions: {
@@ -4134,6 +4633,7 @@ export type Database = {
           utm_source: string | null
           visitor_id: string | null
         }
+        ComputedFields: never
         Relationships: []
       }
     }
@@ -4221,7 +4721,7 @@ export type Database = {
         }[]
       }
       analytics_realtime: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           minute: string
           pageviews: number
@@ -4389,12 +4889,15 @@ export type Database = {
           title: string
         }[]
       }
-      get_public_site_settings: { Args: never; Returns: Json }
+      get_public_site_settings: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
       hit_rate_limit: {
         Args: { p_key: string; p_max: number; p_window_s: number }
         Returns: boolean
       }
-      is_admin: { Args: never; Returns: boolean }
+      is_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
       log_404: {
         Args: { p_path: string; p_reason?: string; p_referrer?: string }
         Returns: undefined
