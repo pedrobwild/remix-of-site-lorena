@@ -1,0 +1,23 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='420' height='412' viewBox='0 0 420 412' font-family='Arial, Helvetica, sans-serif'>
+<rect width='420' height='412' fill='#fff'/>
+<text x='16' y='28' font-size='16' font-weight='bold' fill='#111827' text-anchor='start'>180 clientes, 198 contratos: 16</text><text x='16' y='48' font-size='16' font-weight='bold' fill='#111827' text-anchor='start'>contrataram 2 ou mais reformas</text>
+<text x='16' y='72' font-size='11' fill='#6B7280' text-anchor='start'>Planilha de contratos Bewild (extração 27/09/2026), 198</text><text x='16' y='87' font-size='11' fill='#6B7280' text-anchor='start'>contratos válidos</text>
+<text x='122' y='143.0' font-size='12' fill='#111827' text-anchor='end'>1 contrato</text>
+<rect x='130' y='124' width='154.9' height='28' fill='#1F4E5F' rx='3'/>
+<text x='290.9' y='143.0' font-size='12' fill='#111827'>164 clientes (91%)</text>
+<text x='122' y='183.0' font-size='12' fill='#111827' text-anchor='end'>2 contratos</text>
+<rect x='130' y='164' width='13.2' height='28' fill='#E8732A' rx='3'/>
+<text x='149.2' y='183.0' font-size='12' fill='#111827'>14</text>
+<text x='122' y='223.0' font-size='12' fill='#111827' text-anchor='end'>3 contratos</text>
+<rect x='130' y='204' width='2.0' height='28' fill='#E8732A' rx='3'/>
+<text x='138.0' y='223.0' font-size='12' fill='#111827'>2</text>
+<text x='122' y='263.0' font-size='12' fill='#111827' text-anchor='end'>Contr. de repetentes</text>
+<rect x='130' y='244' width='32.1' height='28' fill='#E8732A' rx='3'/>
+<text x='168.1' y='263.0' font-size='12' fill='#111827'>34 contratos (17%)</text>
+<text x='122' y='303.0' font-size='12' fill='#111827' text-anchor='end'>Mesmo prédio</text>
+<rect x='130' y='284' width='6.6' height='28' fill='#6B7280' rx='3'/>
+<text x='142.6' y='303.0' font-size='12' fill='#111827'>7 de 16</text>
+<text x='122' y='343.0' font-size='12' fill='#111827' text-anchor='end'>Mesmo projeto</text>
+<rect x='130' y='324' width='5.7' height='28' fill='#6B7280' rx='3'/>
+<text x='141.7' y='343.0' font-size='12' fill='#111827'>6 de 16</text>
+<text x='16' y='380' font-size='11' fill='#6B7280' text-anchor='start'>Base: 205 linhas, 7 exclusões (5 primeiros contratos, 1</text><text x='16' y='395' font-size='11' fill='#6B7280' text-anchor='start'>contrato de 2 unidades, 1 valor incompatível).</text></svg>

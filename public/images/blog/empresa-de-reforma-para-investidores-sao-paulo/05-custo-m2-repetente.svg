@@ -1,0 +1,27 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='315' viewBox='0 0 720 315' font-family='Arial, Helvetica, sans-serif'>
+<rect width='720' height='315' fill='#fff'/>
+<text x='16' y='28' font-size='17' font-weight='bold' fill='#111827' text-anchor='start'>Custo por m²: quem repete paga o mesmo que quem contrata uma vez</text>
+<text x='16' y='53' font-size='12' fill='#6B7280' text-anchor='start'>Reforma completa, R$ por m² de área privativa; 198 contratos Bewild (27/09/2026)</text>
+<line x1='170.0' y1='81' x2='170.0' y2='227' stroke='#D1D5DB'/>
+<text x='170.0' y='243' font-size='12' fill='#6B7280' text-anchor='middle'>2.000</text>
+<line x1='297.5' y1='81' x2='297.5' y2='227' stroke='#D1D5DB'/>
+<text x='297.5' y='243' font-size='12' fill='#6B7280' text-anchor='middle'>2.400</text>
+<line x1='425.0' y1='81' x2='425.0' y2='227' stroke='#D1D5DB'/>
+<text x='425.0' y='243' font-size='12' fill='#6B7280' text-anchor='middle'>2.800</text>
+<line x1='552.5' y1='81' x2='552.5' y2='227' stroke='#D1D5DB'/>
+<text x='552.5' y='243' font-size='12' fill='#6B7280' text-anchor='middle'>3.200</text>
+<line x1='680.0' y1='81' x2='680.0' y2='227' stroke='#D1D5DB'/>
+<text x='680.0' y='243' font-size='12' fill='#6B7280' text-anchor='middle'>3.600</text>
+<text x='162' y='117.0' font-size='13' fill='#111827' text-anchor='end'>1 contrato (164)</text>
+<rect x='321.1' y='102.0' width='214.2' height='20' fill='#5B8A99' opacity='0.45' rx='3'/>
+<rect x='405.1' y='98.0' width='4' height='28' fill='#E8732A'/>
+<text x='543.3' y='117.0' font-size='12' fill='#111827'>med. R$ 2.744 · n=164</text>
+<text x='162' y='163.0' font-size='13' fill='#111827' text-anchor='end'>2+ contratos (34)</text>
+<rect x='331.6' y='148.0' width='230.1' height='20' fill='#5B8A99' opacity='0.45' rx='3'/>
+<rect x='406.1' y='144.0' width='4' height='28' fill='#E8732A'/>
+<text x='569.7' y='163.0' font-size='12' fill='#111827'>med. R$ 2.747 · n=34</text>
+<text x='162' y='209.0' font-size='13' fill='#111827' text-anchor='end'>Todos (198)</text>
+<rect x='323.3' y='194.0' width='213.6' height='20' fill='#5B8A99' opacity='0.45' rx='3'/>
+<rect x='405.1' y='190.0' width='4' height='28' fill='#E8732A'/>
+<text x='544.9' y='209.0' font-size='12' fill='#111827'>med. R$ 2.744 · n=198</text>
+<text x='16' y='261' font-size='12' fill='#6B7280' text-anchor='start'>Faixa clara = metade do meio (1º ao 3º quartil); traço laranja = mediana. R$ por m².</text><text x='16' y='277' font-size='12' fill='#6B7280' text-anchor='start'>Mediana por m² idêntica (R$ 2.744 × R$ 2.747). Valor mediano do contrato: R$ 71.919 × R$ 79.366</text><text x='16' y='293' font-size='12' fill='#6B7280' text-anchor='start'>(área maior).</text></svg>

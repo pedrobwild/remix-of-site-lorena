@@ -1,0 +1,23 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='329' viewBox='0 0 720 329' font-family='Arial, Helvetica, sans-serif'>
+<rect width='720' height='329' fill='#fff'/>
+<text x='16' y='28' font-size='17' font-weight='bold' fill='#111827' text-anchor='start'>Os números que entram na conta do investidor (out/nov 2026)</text>
+<text x='16' y='53' font-size='12' fill='#6B7280' text-anchor='start'>Taxas ao ano, % — comparação de referência, não previsão de retorno</text>
+<text x='312' y='107.0' font-size='13' fill='#111827' text-anchor='end'>Selic (Copom 04/11/2026)</text>
+<rect x='320' y='91' width='256.7' height='22' fill='#6B7280' rx='3'/>
+<text x='582.7' y='107.0' font-size='13' fill='#111827'>13,75%</text>
+<text x='312' y='141.0' font-size='13' fill='#111827' text-anchor='end'>INCC-M 12 meses, SP (nov/26)</text>
+<rect x='320' y='125' width='139.1' height='22' fill='#E8732A' rx='3'/>
+<text x='465.1' y='141.0' font-size='13' fill='#111827'>7,45%</text>
+<text x='312' y='175.0' font-size='13' fill='#111827' text-anchor='end'>INCC-M 12 meses, Brasil (nov/26)</text>
+<rect x='320' y='159' width='126.4' height='22' fill='#E8732A' rx='3'/>
+<text x='452.4' y='175.0' font-size='13' fill='#111827'>6,77%</text>
+<text x='312' y='209.0' font-size='13' fill='#111827' text-anchor='end'>Aluguel SP 12 meses (FipeZap out/26)</text>
+<rect x='320' y='193' width='123.8' height='22' fill='#1F4E5F' rx='3'/>
+<text x='449.8' y='209.0' font-size='13' fill='#111827'>6,63%</text>
+<text x='312' y='243.0' font-size='13' fill='#111827' text-anchor='end'>Rentabilidade do aluguel SP (FipeZap out/26)</text>
+<rect x='320' y='227' width='120.2' height='22' fill='#1F4E5F' rx='3'/>
+<text x='446.2' y='243.0' font-size='13' fill='#111827'>6,44%</text>
+<text x='312' y='277.0' font-size='13' fill='#111827' text-anchor='end'>IPCA 12 meses (out/26)</text>
+<rect x='320' y='261' width='86.4' height='22' fill='#6B7280' rx='3'/>
+<text x='412.4' y='277.0' font-size='13' fill='#111827'>4,63%</text>
+<text x='16' y='311' font-size='12' fill='#6B7280' text-anchor='start'>Fontes: BCB/Copom; FGV/Ibre INCC-M; FipeZap Locação out/2026; IBGE IPCA out/2026.</text></svg>

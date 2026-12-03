@@ -1,0 +1,23 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='420' height='412' viewBox='0 0 420 412' font-family='Arial, Helvetica, sans-serif'>
+<rect width='420' height='412' fill='#fff'/>
+<text x='16' y='28' font-size='16' font-weight='bold' fill='#111827' text-anchor='start'>Os números que entram na conta do</text><text x='16' y='48' font-size='16' font-weight='bold' fill='#111827' text-anchor='start'>investidor (out/nov 2026)</text>
+<text x='16' y='72' font-size='11' fill='#6B7280' text-anchor='start'>Taxas ao ano, % — comparação de referência, não</text><text x='16' y='87' font-size='11' fill='#6B7280' text-anchor='start'>previsão de retorno</text>
+<text x='122' y='143.0' font-size='12' fill='#111827' text-anchor='end'>Selic</text>
+<rect x='130' y='124' width='155.8' height='28' fill='#6B7280' rx='3'/>
+<text x='291.8' y='143.0' font-size='12' fill='#111827'>13,75%</text>
+<text x='122' y='183.0' font-size='12' fill='#111827' text-anchor='end'>INCC-M SP 12m</text>
+<rect x='130' y='164' width='84.4' height='28' fill='#E8732A' rx='3'/>
+<text x='220.4' y='183.0' font-size='12' fill='#111827'>7,45%</text>
+<text x='122' y='223.0' font-size='12' fill='#111827' text-anchor='end'>INCC-M BR 12m</text>
+<rect x='130' y='204' width='76.7' height='28' fill='#E8732A' rx='3'/>
+<text x='212.7' y='223.0' font-size='12' fill='#111827'>6,77%</text>
+<text x='122' y='263.0' font-size='12' fill='#111827' text-anchor='end'>Aluguel SP 12m</text>
+<rect x='130' y='244' width='75.1' height='28' fill='#1F4E5F' rx='3'/>
+<text x='211.1' y='263.0' font-size='12' fill='#111827'>6,63%</text>
+<text x='122' y='303.0' font-size='12' fill='#111827' text-anchor='end'>Rentab. aluguel SP</text>
+<rect x='130' y='284' width='73.0' height='28' fill='#1F4E5F' rx='3'/>
+<text x='209.0' y='303.0' font-size='12' fill='#111827'>6,44%</text>
+<text x='122' y='343.0' font-size='12' fill='#111827' text-anchor='end'>IPCA 12m</text>
+<rect x='130' y='324' width='52.5' height='28' fill='#6B7280' rx='3'/>
+<text x='188.5' y='343.0' font-size='12' fill='#111827'>4,63%</text>
+<text x='16' y='380' font-size='11' fill='#6B7280' text-anchor='start'>Fontes: BCB/Copom; FGV/Ibre INCC-M; FipeZap Locação</text><text x='16' y='395' font-size='11' fill='#6B7280' text-anchor='start'>out/2026; IBGE IPCA out/2026.</text></svg>

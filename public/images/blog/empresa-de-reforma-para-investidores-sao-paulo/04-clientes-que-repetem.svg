@@ -1,0 +1,23 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='345' viewBox='0 0 720 345' font-family='Arial, Helvetica, sans-serif'>
+<rect width='720' height='345' fill='#fff'/>
+<text x='16' y='28' font-size='17' font-weight='bold' fill='#111827' text-anchor='start'>180 clientes, 198 contratos: 16 contrataram 2 ou mais reformas</text>
+<text x='16' y='53' font-size='12' fill='#6B7280' text-anchor='start'>Planilha de contratos Bewild (extração 27/09/2026), 198 contratos válidos</text>
+<text x='292' y='107.0' font-size='13' fill='#111827' text-anchor='end'>Clientes com 1 contrato</text>
+<rect x='300' y='91' width='273.3' height='22' fill='#1F4E5F' rx='3'/>
+<text x='579.3' y='107.0' font-size='13' fill='#111827'>164 clientes (91%)</text>
+<text x='292' y='141.0' font-size='13' fill='#111827' text-anchor='end'>Clientes com 2 contratos</text>
+<rect x='300' y='125' width='23.3' height='22' fill='#E8732A' rx='3'/>
+<text x='329.3' y='141.0' font-size='13' fill='#111827'>14</text>
+<text x='292' y='175.0' font-size='13' fill='#111827' text-anchor='end'>Clientes com 3 contratos</text>
+<rect x='300' y='159' width='3.3' height='22' fill='#E8732A' rx='3'/>
+<text x='309.3' y='175.0' font-size='13' fill='#111827'>2</text>
+<text x='292' y='209.0' font-size='13' fill='#111827' text-anchor='end'>Contratos de quem repetiu</text>
+<rect x='300' y='193' width='56.7' height='22' fill='#E8732A' rx='3'/>
+<text x='362.7' y='209.0' font-size='13' fill='#111827'>34 contratos (17%)</text>
+<text x='292' y='243.0' font-size='13' fill='#111827' text-anchor='end'>Repetiram no mesmo prédio</text>
+<rect x='300' y='227' width='11.7' height='22' fill='#6B7280' rx='3'/>
+<text x='317.7' y='243.0' font-size='13' fill='#111827'>7 de 16</text>
+<text x='292' y='277.0' font-size='13' fill='#111827' text-anchor='end'>Replicaram o mesmo projeto (valor igual)</text>
+<rect x='300' y='261' width='10.0' height='22' fill='#6B7280' rx='3'/>
+<text x='316.0' y='277.0' font-size='13' fill='#111827'>6 de 16</text>
+<text x='16' y='311' font-size='12' fill='#6B7280' text-anchor='start'>Base: 205 linhas, 7 exclusões (5 primeiros contratos, 1 contrato de 2 unidades, 1 valor</text><text x='16' y='327' font-size='12' fill='#6B7280' text-anchor='start'>incompatível).</text></svg>
