@@ -1,0 +1,30 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='330' viewBox='0 0 720 330' font-family='-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif' role='img'>
+<rect width='720' height='330' fill='#fff'/>
+<text x='20' y='26' font-size='17' font-weight='700' fill='#1E2A2F'>Quem pede reforma completa, por metragem e objetivo: 258 pedidos</text>
+<text x='20' y='48' font-size='12' fill='#7A8A91'>Pedidos do site entre 08/09 e 08/12/2026 com área e objetivo informados.</text>
+<text x='20' y='64' font-size='12' fill='#7A8A91'>Laranja = para morar; azul = alugar, short stay ou uso misto</text>
+<text x='162' y='109.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Até 20 m²</text>
+<rect x='170' y='95.0' width='10.9' height='20' rx='3' fill='#E0742A'/>
+<rect x='182.9' y='95.0' width='27.2' height='20' rx='3' fill='#1F4E5F'/>
+<text x='216.1' y='109.0' font-size='12' fill='#1E2A2F'>11 pedidos · 27% para morar</text>
+<text x='162' y='147.0' font-size='12' text-anchor='end' fill='#1E2A2F'>21 a 30 m²</text>
+<rect x='170' y='133.0' width='98.5' height='20' rx='3' fill='#E0742A'/>
+<rect x='270.6' y='133.0' width='238.9' height='20' rx='3' fill='#1F4E5F'/>
+<text x='515.5' y='147.0' font-size='12' fill='#1E2A2F'>93 pedidos · 29% para morar</text>
+<text x='162' y='185.0' font-size='12' text-anchor='end' fill='#1E2A2F'>31 a 45 m²</text>
+<rect x='170' y='171.0' width='211.7' height='20' rx='3' fill='#E0742A'/>
+<rect x='383.7' y='171.0' width='125.8' height='20' rx='3' fill='#1F4E5F'/>
+<text x='515.5' y='185.0' font-size='12' fill='#1E2A2F'>93 pedidos · 62% para morar</text>
+<text x='162' y='223.0' font-size='12' text-anchor='end' fill='#1E2A2F'>46 a 70 m²</text>
+<rect x='170' y='209.0' width='87.6' height='20' rx='3' fill='#E0742A'/>
+<rect x='259.6' y='209.0' width='19.9' height='20' rx='3' fill='#1F4E5F'/>
+<text x='285.5' y='223.0' font-size='12' fill='#1E2A2F'>30 pedidos · 80% para morar</text>
+<text x='162' y='261.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Mais de 70 m²</text>
+<rect x='170' y='247.0' width='91.2' height='20' rx='3' fill='#E0742A'/>
+<rect x='263.2' y='247.0' width='19.9' height='20' rx='3' fill='#1F4E5F'/>
+<text x='289.1' y='261.0' font-size='12' fill='#1E2A2F'>31 pedidos · 81% para morar</text>
+<rect x='170' y='279' width='12' height='12' rx='2' fill='#E0742A'/><text x='186' y='289' font-size='12' fill='#1E2A2F'>Para morar</text>
+<rect x='280' y='279' width='12' height='12' rx='2' fill='#1F4E5F'/><text x='296' y='289' font-size='12' fill='#1E2A2F'>Alugar, short stay ou misto</text>
+<line x1='170' y1='82' x2='170' y2='276' stroke='#C9D2D6'/>
+<text x='20' y='322' font-size='11' fill='#7A8A91'>Fonte: formulário de orçamento bewild.com.br, 258 pedidos com área e objetivo (08/09–08/12/2026), só agregados.</text>
+</svg>

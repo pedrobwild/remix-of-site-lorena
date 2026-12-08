@@ -1,0 +1,25 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='352' viewBox='0 0 720 352' font-family='-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif' role='img'>
+<rect width='720' height='352' fill='#fff'/>
+<text x='20' y='26' font-size='17' font-weight='700' fill='#1E2A2F'>Do pedido de orçamento à entrega: onde o projeto entra na linha do tempo</text>
+<text x='20' y='48' font-size='12' fill='#7A8A91'>Durações típicas na Bewild, em dias úteis (obra contratual: 60 a 80 dias úteis conforme a metragem).</text>
+<text x='20' y='64' font-size='12' fill='#7A8A91'>O condomínio decide o prazo de aprovação do plano de reforma</text>
+<text x='262' y='108.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Faixa de investimento</text>
+<rect x='270.0' y='94.0' width='4.1' height='20' rx='3' fill='#1F4E5F'/>
+<text x='280.1' y='108.0' font-size='12' text-anchor='start' fill='#1E2A2F'>até 1 dia útil</text>
+<text x='262' y='144.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Visita, medição e layout</text>
+<rect x='274.1' y='130.0' width='20.7' height='20' rx='3' fill='#1F4E5F'/>
+<text x='262' y='180.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Projeto 3D com revisões e memorial</text>
+<rect x='294.8' y='166.0' width='62.0' height='20' rx='3' fill='#E0742A'/>
+<text x='362.8' y='180.0' font-size='12' text-anchor='start' fill='#1E2A2F'>1 a 3 semanas</text>
+<text x='262' y='216.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Plano de reforma e RRT no condomínio</text>
+<rect x='356.8' y='202.0' width='41.3' height='20' rx='3' fill='#E0742A'/>
+<text x='404.2' y='216.0' font-size='12' text-anchor='start' fill='#1E2A2F'>NBR 16280</text>
+<text x='262' y='252.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Obra</text>
+<rect x='398.2' y='238.0' width='289.4' height='20' rx='3' fill='#1F4E5F'/>
+<text x='681.6' y='252.0' font-size='12' text-anchor='end' fill='#fff'>60 a 80 dias úteis</text>
+<text x='262' y='288.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Entrega: vistoria, limpeza e fotos</text>
+<rect x='687.6' y='274.0' width='12.4' height='20' rx='3' fill='#1F4E5F'/>
+<line x1='270' y1='82' x2='270' y2='302' stroke='#C9D2D6'/>
+<text x='20' y='330' font-size='11' fill='#7A8A91'>Fonte: contrato e processo Bewild (dez/2026); ABNT NBR 16280.</text>
+<text x='20' y='344' font-size='11' fill='#7A8A91'>A aprovação do condomínio varia por prédio e não é prometida.</text>
+</svg>

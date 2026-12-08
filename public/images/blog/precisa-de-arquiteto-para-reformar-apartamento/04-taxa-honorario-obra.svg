@@ -1,0 +1,25 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='312' viewBox='0 0 720 312' font-family='-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif' role='img'>
+<rect width='720' height='312' fill='#fff'/>
+<text x='20' y='26' font-size='17' font-weight='700' fill='#1E2A2F'>Taxa do conselho, honorário de projeto e obra: três ordens de grandeza</text>
+<text x='20' y='48' font-size='12' fill='#7A8A91'>A taxa de RRT ou ART é fixa e pequena; o honorário do projeto é outra conta; a obra é o resto.</text>
+<text x='20' y='64' font-size='12' fill='#7A8A91'>Barras em escala logarítmica</text>
+<text x='247' y='109.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Taxa de RRT (CAU), 2026</text>
+<rect x='255' y='95.0' width='45.5' height='20' rx='3' fill='#1F4E5F'/>
+<text x='306.5' y='109.0' font-size='12' fill='#1E2A2F'>R$ 130,64</text>
+<text x='247' y='147.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Taxa de ART (CREA) até R$ 15 mil</text>
+<rect x='255' y='133.0' width='36.6' height='20' rx='3' fill='#1F4E5F'/>
+<text x='297.6' y='147.0' font-size='12' fill='#1E2A2F'>R$ 108,39</text>
+<text x='247' y='185.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Taxa de ART (CREA) acima de R$ 15 mil</text>
+<rect x='255' y='171.0' width='82.5' height='20' rx='3' fill='#1F4E5F'/>
+<text x='343.5' y='185.0' font-size='12' fill='#1E2A2F'>R$ 285,59</text>
+<text x='247' y='216.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Projeto e RRT numa reforma</text>
+<text x='247' y='230.0' font-size='12' text-anchor='end' fill='#1E2A2F'>de 31 m² (3,4%)</text>
+<rect x='255' y='209.0' width='186.6' height='20' rx='3' fill='#E0742A'/>
+<text x='447.6' y='223.0' font-size='12' fill='#1E2A2F'>R$ 2.572</text>
+<text x='247' y='254.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Reforma completa mediana</text>
+<text x='247' y='268.0' font-size='12' text-anchor='end' fill='#1E2A2F'>de 28 a 32 m²</text>
+<rect x='255' y='247.0' width='346.8' height='20' rx='3' fill='#1F4E5F'/>
+<text x='607.8' y='261.0' font-size='12' fill='#1E2A2F'>R$ 75.656</text>
+<line x1='255' y1='82' x2='255' y2='276' stroke='#C9D2D6'/>
+<text x='20' y='304' font-size='11' fill='#7A8A91'>Fontes: Ato Declaratório CAU/BR 22/2025 (RRT 2026); Confea, Deliberação CCSS 57/2025 (ART 2026); Índice Bewild nov/2026.</text>
+</svg>
