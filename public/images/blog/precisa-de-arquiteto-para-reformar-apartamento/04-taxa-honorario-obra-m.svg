@@ -1,0 +1,29 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='420' height='348' viewBox='0 0 420 348' font-family='-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif' role='img'>
+<rect width='420' height='348' fill='#fff'/>
+<text x='20' y='26' font-size='15' font-weight='700' fill='#1E2A2F'>Taxa, honorário e obra:</text>
+<text x='20' y='48' font-size='15' font-weight='700' fill='#1E2A2F'>três ordens de grandeza</text>
+<text x='20' y='70' font-size='12' fill='#7A8A91'>RRT e ART são taxas fixas; o projeto é</text>
+<text x='20' y='86' font-size='12' fill='#7A8A91'>honorário; a obra é o resto</text>
+<text x='147' y='131.0' font-size='12' text-anchor='end' fill='#1E2A2F'>RRT (CAU) 2026</text>
+<rect x='155' y='117.0' width='20.2' height='20' rx='3' fill='#1F4E5F'/>
+<text x='181.2' y='131.0' font-size='12' fill='#1E2A2F'>R$ 130,64</text>
+<text x='147' y='162.0' font-size='12' text-anchor='end' fill='#1E2A2F'>ART (CREA)</text>
+<text x='147' y='176.0' font-size='12' text-anchor='end' fill='#1E2A2F'>até R$ 15 mil</text>
+<rect x='155' y='155.0' width='16.3' height='20' rx='3' fill='#1F4E5F'/>
+<text x='177.3' y='169.0' font-size='12' fill='#1E2A2F'>R$ 108,39</text>
+<text x='147' y='200.0' font-size='12' text-anchor='end' fill='#1E2A2F'>ART (CREA)</text>
+<text x='147' y='214.0' font-size='12' text-anchor='end' fill='#1E2A2F'>acima de R$ 15 mil</text>
+<rect x='155' y='193.0' width='36.7' height='20' rx='3' fill='#1F4E5F'/>
+<text x='197.7' y='207.0' font-size='12' fill='#1E2A2F'>R$ 285,59</text>
+<text x='147' y='238.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Projeto e RRT</text>
+<text x='147' y='252.0' font-size='12' text-anchor='end' fill='#1E2A2F'>em 31 m² (3,4%)</text>
+<rect x='155' y='231.0' width='82.9' height='20' rx='3' fill='#E0742A'/>
+<text x='243.9' y='245.0' font-size='12' fill='#1E2A2F'>R$ 2.572</text>
+<text x='147' y='276.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Reforma completa</text>
+<text x='147' y='290.0' font-size='12' text-anchor='end' fill='#1E2A2F'>28 a 32 m²</text>
+<rect x='155' y='269.0' width='154.1' height='20' rx='3' fill='#1F4E5F'/>
+<text x='315.1' y='283.0' font-size='12' fill='#1E2A2F'>R$ 75.656</text>
+<line x1='155' y1='104' x2='155' y2='298' stroke='#C9D2D6'/>
+<text x='20' y='326' font-size='11' fill='#7A8A91'>Fontes: CAU/BR, Ato Declaratório 22/2025; Confea,</text>
+<text x='20' y='340' font-size='11' fill='#7A8A91'>Deliberação CCSS 57/2025; Índice Bewild nov/2026.</text>
+</svg>

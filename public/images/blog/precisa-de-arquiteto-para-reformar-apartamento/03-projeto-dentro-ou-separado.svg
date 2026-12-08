@@ -1,0 +1,33 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='376' viewBox='0 0 720 376' font-family='-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif' role='img'>
+<rect width='720' height='376' fill='#fff'/>
+<text x='20' y='26' font-size='17' font-weight='700' fill='#1E2A2F'>Projeto dentro da reforma completa ou contratado à parte: apartamento de 31 m²</text>
+<text x='20' y='48' font-size='12' fill='#7A8A91'>Faixas de mercado de 2026 aplicadas a 31 m² (mediana dos pedidos sem chaves no site)</text>
+<text x='20' y='64' font-size='12' fill='#7A8A91'>e ao orçamento mediano de R$ 75.656 da faixa de 28 a 32 m² (Índice Bewild)</text>
+<text x='247' y='103.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Projeto dentro da reforma</text>
+<text x='247' y='117.0' font-size='12' text-anchor='end' fill='#1E2A2F'>completa Bewild (3,4%)</text>
+<rect x='305.7' y='96.0' width='3.0' height='20' rx='3' fill='#E0742A'/>
+<text x='311.7' y='110.0' font-size='12' fill='#1E2A2F'>R$ 2.572</text>
+<text x='247' y='143.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Projeto de reforma de apto.</text>
+<text x='247' y='157.0' font-size='12' text-anchor='end' fill='#1E2A2F'>R$ 90–220/m² (Lar Pontual)</text>
+<rect x='310.0' y='136.0' width='79.5' height='20' rx='3' fill='#1F4E5F'/>
+<text x='395.6' y='150.0' font-size='12' fill='#1E2A2F'>R$ 2.790 a R$ 6.820</text>
+<text x='247' y='183.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Design de interiores</text>
+<text x='247' y='197.0' font-size='12' text-anchor='end' fill='#1E2A2F'>R$ 180–350/m² (Lar Pontual)</text>
+<rect x='365.1' y='176.0' width='104.0' height='20' rx='3' fill='#1F4E5F'/>
+<text x='475.1' y='190.0' font-size='12' fill='#1E2A2F'>R$ 5.580 a R$ 10.850</text>
+<text x='247' y='223.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Projeto completo</text>
+<text x='247' y='237.0' font-size='12' text-anchor='end' fill='#1E2A2F'>R$ 80–350/m² (Correio Braziliense)</text>
+<rect x='303.9' y='216.0' width='165.1' height='20' rx='3' fill='#1F4E5F'/>
+<text x='475.1' y='230.0' font-size='12' fill='#1E2A2F'>R$ 2.480 a R$ 10.850</text>
+<text x='247' y='263.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Percentual da obra</text>
+<text x='247' y='277.0' font-size='12' text-anchor='end' fill='#1E2A2F'>5% a 12% (Lar Pontual)</text>
+<rect x='329.6' y='256.0' width='104.5' height='20' rx='3' fill='#1F4E5F'/>
+<text x='440.1' y='270.0' font-size='12' fill='#1E2A2F'>R$ 3.783 a R$ 9.079</text>
+<text x='247' y='303.0' font-size='12' text-anchor='end' fill='#1E2A2F'>Acompanhamento de obra</text>
+<text x='247' y='317.0' font-size='12' text-anchor='end' fill='#1E2A2F'>10% a 20% (Correio Braziliense)</text>
+<rect x='404.3' y='296.0' width='149.3' height='20' rx='3' fill='#1F4E5F'/>
+<text x='559.5' y='310.0' font-size='12' fill='#1E2A2F'>R$ 7.566 a R$ 15.131</text>
+<line x1='255' y1='82' x2='255' y2='326' stroke='#C9D2D6'/>
+<text x='20' y='354' font-size='11' fill='#7A8A91'>Fontes: Índice Bewild nov/2026; Lar Pontual, 25/06/2026 (atual. 22/07) e 24/03/2026 (atual. 30/06);</text>
+<text x='20' y='368' font-size='11' fill='#7A8A91'>Correio Braziliense, 19/06/2026. A faixa Bewild é o valor dentro de um contrato único.</text>
+</svg>
