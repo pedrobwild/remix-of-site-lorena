@@ -244,18 +244,11 @@ describe("/contato", () => {
     expect(screen.getByText("Mensagem recebida")).toBeInTheDocument();
   });
 
-  it("mapa do Google só com consentimento ou clique (PUB-12)", () => {
+  it("não mostra endereço nem mapa do escritório (pedido do Matheus)", () => {
     render(<ContatoPage />);
     expect(document.querySelector("iframe")).toBeNull();
-    expect(screen.getByRole("link", { name: /Abrir no Google Maps/ })).toBeInTheDocument();
-    act(() => setConsent("accepted"));
-    expect(document.querySelector("iframe")).not.toBeNull();
-  });
-
-  it("botão 'Carregar mapa' carrega sem consentimento global", () => {
-    render(<ContatoPage />);
-    fireEvent.click(screen.getByRole("button", { name: "Carregar mapa" }));
-    expect(document.querySelector("iframe")).not.toBeNull();
+    expect(document.body.textContent).not.toMatch(/Pit[uú]|Sala 115|04567/);
+    expect(screen.queryByRole("link", { name: /Google Maps/ })).toBeNull();
   });
 });
 

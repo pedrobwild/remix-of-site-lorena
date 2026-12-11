@@ -5,16 +5,14 @@ export const ATRIBUICAO_CANONICAL = "/atribuicao";
 export const ATRIBUICAO_SEO = {
   title: "Atribuição: como citar a Bewild | Bewild",
   description:
-    "Como citar a Bewild em reportagens e estudos: nome, endereço e link da licença CC BY 4.0 do Índice Bewild de custo de reforma, com crédito pronto.",
+    "Como citar a Bewild em reportagens e estudos: nome oficial e link da licença CC BY 4.0 do Índice Bewild de custo de reforma, com crédito pronto.",
   ogTitle: "Atribuição — como citar a Bewild",
   ogDescription:
-    "Crédito pronto para reportagens: nome oficial da Bewild, endereço e a licença CC BY 4.0 dos dados do Índice Bewild de custo de reforma.",
+    "Crédito pronto para reportagens: nome oficial da Bewild e a licença CC BY 4.0 dos dados do Índice Bewild de custo de reforma.",
 };
 
 /** Identidade da fonte (mesma verdade de src/lib/orgJsonLd.ts — não duplicar mudanças lá). */
 export const ATRIBUICAO_NOME = "Bewild (Bwild Reformas LTDA)";
-export const ATRIBUICAO_ENDERECO =
-  "Rua Pitú, 72, Sala 115 — São Paulo/SP, CEP 04567-060 — Brasil";
 export const ATRIBUICAO_EMAIL = "contato@bewild.com.br";
 export const ATRIBUICAO_TELEFONE = "+55 11 91190-6183";
 export const ATRIBUICAO_SITE = "https://bewild.com.br";

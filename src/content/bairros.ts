@@ -108,7 +108,6 @@ function faqDecisao(label: string, opts: { atendeNota?: string; foraDepois?: str
   return [prazoFaq(label), orcamentoFaq(label), atendeFaq(label, opts.atendeNota), foraFaq(label, opts.foraDepois)];
 }
 
-const SEDE = "Rua Pitú 72, sala 115";
 
 export const BAIRROS_CONTENT: Record<string, BairroContent> = {
   pinheiros: {
@@ -174,7 +173,7 @@ export const BAIRROS_CONTENT: Record<string, BairroContent> = {
   },
   brooklin: {
     intro: [
-      `No Brooklin a Bewild entregou apartamentos de 21,59 a 37,38 m² em prédios como Hub Brooklin by EZ, Level Brooklin, My One Brooklin, Zip Brooklin e Brooklin Noventa. É também o bairro da sede da Bewild, na ${SEDE}.`,
+      `No Brooklin a Bewild entregou apartamentos de 21,59 a 37,38 m² em prédios como Hub Brooklin by EZ, Level Brooklin, My One Brooklin, Zip Brooklin e Brooklin Noventa. É também o bairro da sede da Bewild.`,
       "A região da Berrini e da Chucri Zaidan é o eixo corporativo da zona sul, com a estação Brooklin da Linha 5-Lilás e a Berrini da CPTM; a demanda vem de quem trabalha ali durante a semana. O levantamento de mercado da GuestFavorites não tem página para o Brooklin, então o que a Bewild sabe vem dos próprios contratos: nove em 2025, todos para short stay, o mesmo número de Pinheiros.",
       "Os prédios são novos e as plantas, parecidas entre si: o projeto de interiores é o que diferencia o anúncio, e o que mais pesa no orçamento é a metragem e o padrão de acabamento, não o endereço. A proposta sai com preço fechado e memorial item a item, e a data de entrega fica escrita no contrato, com multa por dia de atraso.",
     ],
@@ -185,7 +184,7 @@ export const BAIRROS_CONTENT: Record<string, BairroContent> = {
       },
       {
         q: "A Bewild tem escritório no Brooklin?",
-        a: `Tem: a sede da Bewild fica na ${SEDE}, no Brooklin. Foram nove contratos no bairro em 2025, todos para short stay, em prédios como Hub Brooklin by EZ, Level Brooklin, My One Brooklin e Zip Brooklin.`,
+        a: `Tem: a sede da Bewild fica no Brooklin. Foram nove contratos no bairro em 2025, todos para short stay, em prédios como Hub Brooklin by EZ, Level Brooklin, My One Brooklin e Zip Brooklin.`,
       },
       ...faqDecisao("Brooklin"),
     ],
@@ -333,7 +332,7 @@ export const BAIRROS_CONTENT: Record<string, BairroContent> = {
       { q: "Quanto custa reformar um studio em Santo Amaro?", a: CUSTO_FAQ_CIDADE },
       {
         q: "O escritório da Bewild fica perto de Santo Amaro?",
-        a: `Fica: a sede da Bewild é no Brooklin, vizinho, na ${SEDE}.`,
+        a: `Fica: a sede da Bewild é no Brooklin, vizinho.`,
       },
       ...faqDecisao("Santo Amaro"),
     ],

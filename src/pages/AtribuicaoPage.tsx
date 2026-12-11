@@ -3,7 +3,6 @@ import BwaNav from "@/components/BwaNav";
 import {
   ATRIBUICAO_CANONICAL,
   ATRIBUICAO_EMAIL,
-  ATRIBUICAO_ENDERECO,
   ATRIBUICAO_LICENCA_NOME,
   ATRIBUICAO_LICENCA_URL,
   ATRIBUICAO_LINHA,
@@ -18,7 +17,7 @@ import "@/styles/post.css";
 
 /**
  * /atribuicao — página para reportagens e estudos citarem a Bewild como
- * fonte: nome, endereço, licença e linha de crédito pronta para copiar.
+ * fonte: nome, licença e linha de crédito pronta para copiar.
  * Conteúdo estático (não vem do banco nem do painel).
  */
 export default function AtribuicaoPage() {
@@ -39,8 +38,8 @@ export default function AtribuicaoPage() {
             <h1 className="pt-title">Atribuição da Bewild.</h1>
             <p className="pt-excerpt">
               Esta página reúne o que uma reportagem, um estudo ou um material
-              precisa para citar a Bewild como fonte: o nome oficial, o
-              endereço e o link da licença dos dados do{" "}
+              precisa para citar a Bewild como fonte: o nome oficial e o
+              link da licença dos dados do{" "}
               <a href="/indice-de-custo-de-reforma">Índice Bewild de custo de reforma</a>.
             </p>
             <div className="pt-meta">
@@ -60,9 +59,6 @@ export default function AtribuicaoPage() {
                 em contrato e 5 anos de garantia.
               </p>
               <ul>
-                <li>
-                  <strong>Endereço:</strong> {ATRIBUICAO_ENDERECO}
-                </li>
                 <li>
                   <strong>Site:</strong>{" "}
                   <a href={ATRIBUICAO_SITE}>{ATRIBUICAO_SITE.replace("https://", "")}</a>

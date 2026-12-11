@@ -10,7 +10,6 @@ import { describe, expect, it } from "vitest";
 
 import {
   ATRIBUICAO_EMAIL,
-  ATRIBUICAO_ENDERECO,
   ATRIBUICAO_LICENCA_NOME,
   ATRIBUICAO_LICENCA_URL,
   ATRIBUICAO_LINHA,
@@ -21,11 +20,6 @@ import { ORG_ADDRESS, ORG_EMAIL, ORG_LEGAL_NAME } from "@/lib/orgJsonLd";
 describe("página de atribuição", () => {
   it("nome usa a razão social do JSON-LD", () => {
     expect(ATRIBUICAO_NOME).toContain(ORG_LEGAL_NAME);
-  });
-
-  it("endereço é o mesmo endereço oficial da Organization", () => {
-    expect(ATRIBUICAO_ENDERECO).toContain(ORG_ADDRESS.streetAddress);
-    expect(ATRIBUICAO_ENDERECO).toContain(ORG_ADDRESS.postalCode);
   });
 
   it("e-mail é o mesmo da Organization", () => {

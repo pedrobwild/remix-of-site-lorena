@@ -4,7 +4,6 @@ import BwaFooter from "@/components/BwaFooter";
 import BwaNav from "@/components/BwaNav";
 import FormPrivacyNote from "@/components/FormPrivacyNote";
 import { CONTACT, whatsappHref } from "@/components/landing/content";
-import { isConsentAccepted, onConsentChange } from "@/lib/cookieConsent";
 import type { LeadPayload } from "@/lib/leadDelivery";
 import {
   buildLeadMessage,
@@ -27,19 +26,6 @@ import {
 import { useSeo } from "@/lib/useSeo";
 import { useSiteSettings } from "@/lib/useSiteSettings";
 import "./contato.css";
-
-// Endereço padrão; a sincronização semanal com a ficha do Google (gbp-sync)
-// pode sobrescrever via site_settings.address_street.
-const FALLBACK_ADDRESS = "Rua Pitú, 72, Sala 115, Brooklin, São Paulo-SP";
-
-function mapUrls(address: string) {
-  const query = encodeURIComponent(address);
-  return {
-    embed: `https://www.google.com/maps?q=${query}&output=embed`,
-    link: `https://www.google.com/maps/search/?api=1&query=${query}`,
-    rota: `https://www.google.com/maps/dir/?api=1&destination=${query}`,
-  };
-}
 
 type Campo = "nome" | "whats" | "mail" | "mensagem";
 const CAMPOS: readonly Campo[] = ["nome", "whats", "mail", "mensagem"];
@@ -66,54 +52,11 @@ function validar(v: Record<Campo, string>): FieldErrors<Campo> {
   return e;
 }
 
-/**
- * Mapa do escritório. O embed do Google Maps grava cookies do Google, então
- * só carrega com o consentimento aceito — ou quando o visitante pede.
- */
-function MapaEscritorio({ address }: { address: string }) {
-  const [consentido, setConsentido] = useState(isConsentAccepted);
-  const [pedido, setPedido] = useState(false);
-  const urls = mapUrls(address);
-
-  useEffect(() => onConsentChange((v) => setConsentido(v === "accepted")), []);
-
-  if (consentido || pedido) {
-    return (
-      <iframe
-        className="bwa-contact-map"
-        title="Mapa do escritório Bewild no Brooklin"
-        src={urls.embed}
-        loading="lazy"
-        referrerPolicy="no-referrer-when-downgrade"
-      />
-    );
-  }
-
-  return (
-    <div className="bwa-contact-map-placeholder">
-      <p className="bwa-label">Mapa · Brooklin</p>
-      <p>
-        O mapa vem do Google Maps, que grava cookies próprios. Por isso ele só carrega se você
-        pedir.
-      </p>
-      <div className="bwa-contact-map-actions">
-        <button type="button" className="bwa-button" onClick={() => setPedido(true)}>
-          Carregar mapa
-        </button>
-        <a className="bwa-contact-link" href={urls.link} target="_blank" rel="noopener noreferrer">
-          Abrir no Google Maps <span aria-hidden="true">↗</span>
-        </a>
-      </div>
-    </div>
-  );
-}
-
 export default function ContatoPage() {
   useCtaClickTracking("contato");
   const { settings } = useSiteSettings();
   const email = settings?.contact_email || CONTACT.email;
-  // Endereço/telefone sincronizados da ficha do Google (gbp-sync semanal).
-  const address = settings?.address_street?.trim() || FALLBACK_ADDRESS;
+  // Telefone sincronizado da ficha do Google (gbp-sync semanal).
   const phone = settings?.contact_phone?.trim() || null;
 
   const [nome, setNome] = useState("");
@@ -252,25 +195,11 @@ export default function ContatoPage() {
                 <div>
                   <p className="bwa-label">Escritório</p>
                   <h2>Brooklin</h2>
-                  <address>{address}</address>
                   {phone && <p>Telefone: {phone}</p>}
                   {/* Antes ficava em /mapa, que desde 27/10/2026 redireciona para cá. */}
                   <p>Seg–sex 9h às 19h · Sáb 9h às 17h. Visitas com hora marcada.</p>
-                  <a
-                    className="bwa-contact-link"
-                    href={mapUrls(address).rota}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    data-cta="contato-tracar-rota"
-                  >
-                    Traçar rota no Google Maps <span aria-hidden="true">↗</span>
-                  </a>
                 </div>
               </article>
-            </div>
-
-            <div className="bwa-contact-map-wrap">
-              <MapaEscritorio address={address} />
             </div>
           </div>
         </section>
