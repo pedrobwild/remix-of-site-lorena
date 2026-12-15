@@ -1,0 +1,38 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='332' viewBox='0 0 720 332' role='img' aria-label='Quem já tem as chaves do imóvel, por objetivo'>
+<rect width='720' height='332' fill='#fff'/>
+<style>text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}</style>
+<text x='24' y='34' font-size='18' font-weight='700' fill='#1F2A30'>Quem já tem as chaves do imóvel, por objetivo</text>
+<text x='24' y='56' font-size='13' fill='#5B6770'>Pedidos com o campo preenchido, 08/09 a 15/12/2026</text>
+<g transform='translate(0,0)'>
+<rect x='150' y='84' width='283' height='26' rx='3' fill='#E07A2F' opacity='1'/>
+<text x='292' y='102' font-size='12' font-weight='600' text-anchor='middle' fill='#fff'>53%</text>
+<rect x='435' y='84' width='223' height='26' rx='3' fill='#0F7A9C' opacity='1'/>
+<text x='546' y='102' font-size='12' font-weight='600' text-anchor='middle' fill='#fff'>42%</text>
+<rect x='660' y='84' width='28' height='26' rx='3' fill='#0F7A9C' opacity='0.45'/>
+<text x='140' y='101' font-size='13' text-anchor='end' fill='#1F2A30'>Locação tradicional</text>
+<text x='696' y='126' font-size='11' text-anchor='end' fill='#5B6770'>n = 36</text>
+<rect x='150' y='136' width='224' height='26' rx='3' fill='#E07A2F' opacity='1'/>
+<text x='262' y='154' font-size='12' font-weight='600' text-anchor='middle' fill='#fff'>42%</text>
+<rect x='376' y='136' width='214' height='26' rx='3' fill='#0F7A9C' opacity='1'/>
+<text x='483' y='154' font-size='12' font-weight='600' text-anchor='middle' fill='#fff'>40%</text>
+<rect x='592' y='136' width='96' height='26' rx='3' fill='#0F7A9C' opacity='0.45'/>
+<text x='640' y='154' font-size='12' font-weight='600' text-anchor='middle' fill='#1F2A30'>18%</text>
+<text x='140' y='153' font-size='13' text-anchor='end' fill='#1F2A30'>Short stay</text>
+<text x='696' y='178' font-size='11' text-anchor='end' fill='#5B6770'>n = 55</text>
+<rect x='150' y='188' width='184' height='26' rx='3' fill='#E07A2F' opacity='1'/>
+<text x='242' y='206' font-size='12' font-weight='600' text-anchor='middle' fill='#fff'>35%</text>
+<rect x='336' y='188' width='243' height='26' rx='3' fill='#0F7A9C' opacity='1'/>
+<text x='458' y='206' font-size='12' font-weight='600' text-anchor='middle' fill='#fff'>45%</text>
+<rect x='581' y='188' width='107' height='26' rx='3' fill='#0F7A9C' opacity='0.45'/>
+<text x='635' y='206' font-size='12' font-weight='600' text-anchor='middle' fill='#1F2A30'>20%</text>
+<text x='140' y='205' font-size='13' text-anchor='end' fill='#1F2A30'>Moradia</text>
+<text x='696' y='230' font-size='11' text-anchor='end' fill='#5B6770'>n = 139</text>
+<rect x='24' y='262' width='14' height='14' rx='3' fill='#E07A2F' opacity='1'/>
+<text x='44' y='274' font-size='12' fill='#1F2A30'>Já tenho as chaves</text>
+<rect x='244' y='262' width='14' height='14' rx='3' fill='#0F7A9C' opacity='1'/>
+<text x='264' y='274' font-size='12' fill='#1F2A30'>Ainda não</text>
+<rect x='464' y='262' width='14' height='14' rx='3' fill='#0F7A9C' opacity='0.45'/>
+<text x='484' y='274' font-size='12' fill='#1F2A30'>Estou comprando</text>
+</g>
+<text x='24' y='312' font-size='12' fill='#5B6770'>Fonte: Bewild, pedidos do site (agregado). Quem reforma para alugar costuma já ter o imóvel.</text>
+</svg>
