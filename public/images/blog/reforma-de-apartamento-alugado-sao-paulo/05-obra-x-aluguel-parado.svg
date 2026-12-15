@@ -1,0 +1,23 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='392' viewBox='0 0 720 392' role='img' aria-label='Reforma completa e aluguel parado, lado a lado'>
+<rect width='720' height='392' fill='#fff'/>
+<style>text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}</style>
+<text x='24' y='34' font-size='18' font-weight='700' fill='#1F2A30'>Reforma completa e aluguel parado, lado a lado</text>
+<text x='24' y='56' font-size='13' fill='#5B6770'>Mediana do Índice Bewild até 45 m²; reta de 198 contratos acima. Aluguel FipeZap SP nov/2026</text>
+<g transform='translate(0,0)'>
+<text x='80' y='98' font-size='13' font-weight='600' text-anchor='end' fill='#1F2A30'>30 m²</text>
+<rect x='90' y='84' width='134' height='18' rx='4' fill='#0F7A9C'/><text x='230' y='98' font-size='12' fill='#1F2A30'>R$ 75.656</text>
+<rect x='90' y='106' width='10' height='18' rx='4' fill='#E07A2F'/><text x='106' y='120' font-size='12' fill='#1F2A30'>R$ 5.789 (8% da obra)</text>
+<text x='80' y='156' font-size='13' font-weight='600' text-anchor='end' fill='#1F2A30'>45 m²</text>
+<rect x='90' y='142' width='195' height='18' rx='4' fill='#0F7A9C'/><text x='291' y='156' font-size='12' fill='#1F2A30'>R$ 109.938</text>
+<rect x='90' y='164' width='20' height='18' rx='4' fill='#E07A2F'/><text x='116' y='178' font-size='12' fill='#1F2A30'>R$ 11.578 (11% da obra)</text>
+<text x='80' y='214' font-size='13' font-weight='600' text-anchor='end' fill='#1F2A30'>70 m²</text>
+<rect x='90' y='200' width='308' height='18' rx='4' fill='#0F7A9C'/><text x='404' y='214' font-size='12' fill='#1F2A30'>R$ 174.205</text>
+<rect x='90' y='222' width='36' height='18' rx='4' fill='#E07A2F'/><text x='132' y='236' font-size='12' fill='#1F2A30'>R$ 20.184 (12% da obra)</text>
+<text x='80' y='272' font-size='13' font-weight='600' text-anchor='end' fill='#1F2A30'>100 m²</text>
+<rect x='90' y='258' width='427' height='18' rx='4' fill='#0F7A9C'/><text x='523' y='272' font-size='12' fill='#1F2A30'>R$ 241.555</text>
+<rect x='90' y='280' width='54' height='18' rx='4' fill='#E07A2F'/><text x='150' y='294' font-size='12' fill='#1F2A30'>R$ 30.608 (13% da obra)</text>
+<rect x='24' y='326' width='14' height='14' rx='3' fill='#0F7A9C'/><text x='44' y='338' font-size='12' fill='#1F2A30'>Reforma completa (obra, marcenaria, móveis)</text>
+<rect x='330' y='326' width='14' height='14' rx='3' fill='#E07A2F'/><text x='350' y='338' font-size='12' fill='#1F2A30'>Aluguel parado durante a obra</text>
+</g>
+<text x='24' y='372' font-size='12' fill='#5B6770'>Fonte: Índice Bewild nov/2026 (585 orçamentos); reta de 198 contratos (acima de 45 m²); FipeZap nov/2026.</text>
+</svg>

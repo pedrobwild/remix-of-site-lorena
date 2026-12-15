@@ -1,0 +1,28 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='420' height='394' viewBox='0 0 420 394' role='img' aria-label='Entre um inquilino e outro: a linha do tempo de uma reforma'>
+<rect width='420' height='394' fill='#fff'/>
+<style>text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}</style>
+<text x='24' y='34' font-size='16' font-weight='700' fill='#1F2A30'>Entre um inquilino e outro: a linha do</text>
+<text x='24' y='56' font-size='16' font-weight='700' fill='#1F2A30'>tempo de uma reforma</text>
+<text x='24' y='78' font-size='13' fill='#5B6770'>Dias corridos, exemplo de um imóvel de até 30 m²</text>
+<g transform='translate(0,22)'>
+<text x='120' y='96' font-size='13' text-anchor='end' fill='#1F2A30'>Aviso ao</text>
+<text x='120' y='110' font-size='13' text-anchor='end' fill='#1F2A30'>inquilino</text>
+<rect x='130' y='84' width='34' height='20' rx='4' fill='#0F7A9C'/>
+<text x='130' y='120' font-size='12' fill='#5B6770'>30 dias · 30 dias (art. 46, Lei 8.245)</text>
+<text x='120' y='148' font-size='13' text-anchor='end' fill='#1F2A30'>Projeto e</text>
+<text x='120' y='162' font-size='13' text-anchor='end' fill='#1F2A30'>aprovação no</text>
+<text x='120' y='176' font-size='13' text-anchor='end' fill='#1F2A30'>prédio</text>
+<rect x='166' y='136' width='65' height='20' rx='4' fill='#0F7A9C'/>
+<text x='130' y='172' font-size='12' fill='#5B6770'>56 dias · 4 a 8 semanas + 1 a 4 semanas</text>
+<text x='120' y='200' font-size='13' text-anchor='end' fill='#1F2A30'>Obra (30 m²)</text>
+<rect x='233' y='188' width='102' height='20' rx='4' fill='#E07A2F'/>
+<text x='130' y='224' font-size='12' fill='#5B6770'>87 dias · 60 dias úteis ≈ 87 dias</text>
+<text x='120' y='252' font-size='13' text-anchor='end' fill='#1F2A30'>Anúncio e novo</text>
+<text x='120' y='266' font-size='13' text-anchor='end' fill='#1F2A30'>contrato</text>
+<rect x='336' y='240' width='52' height='20' rx='4' fill='#0F7A9C'/>
+<text x='130' y='276' font-size='12' fill='#5B6770'>45 dias · varia; 30 a 60 dias é comum</text>
+<text x='130' y='300' font-size='13' font-weight='600' fill='#1F2A30'>Total: cerca de 218 dias, 7 meses sem aluguel</text>
+</g>
+<text x='24' y='360' font-size='12' fill='#5B6770'>Fonte: Lei 8.245/91; prazos de projeto e obra do contrato</text>
+<text x='24' y='374' font-size='12' fill='#5B6770'>Bewild (60 dias úteis até 30 m²). Anúncio: estimativa.</text>
+</svg>

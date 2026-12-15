@@ -1,0 +1,28 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='420' height='402' viewBox='0 0 420 402' role='img' aria-label='Aluguel, custo de obra e inflação em 12 meses (nov/2026)'>
+<rect width='420' height='402' fill='#fff'/>
+<style>text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}</style>
+<text x='24' y='34' font-size='16' font-weight='700' fill='#1F2A30'>Aluguel, custo de obra e inflação em</text>
+<text x='24' y='56' font-size='16' font-weight='700' fill='#1F2A30'>12 meses (nov/2026)</text>
+<text x='24' y='78' font-size='13' fill='#5B6770'>Variação acumulada em 12 meses, em %</text>
+<g transform='translate(0,22)'>
+<text x='112' y='100' font-size='13' text-anchor='end' fill='#1F2A30'>Aluguel SP</text>
+<text x='112' y='114' font-size='13' text-anchor='end' fill='#1F2A30'>(FipeZap)</text>
+<rect x='120' y='93' width='130.5' height='20' rx='4' fill='#E07A2F'/>
+<text x='258.5' y='108' font-size='13' font-weight='600' fill='#1F2A30'>6,66%</text>
+<text x='112' y='146' font-size='13' text-anchor='end' fill='#1F2A30'>Aluguel Brasil</text>
+<text x='112' y='160' font-size='13' text-anchor='end' fill='#1F2A30'>(FipeZap)</text>
+<rect x='120' y='139' width='169.3' height='20' rx='4' fill='#0F7A9C'/>
+<text x='297.3' y='154' font-size='13' font-weight='600' fill='#1F2A30'>8,64%</text>
+<text x='112' y='199' font-size='13' text-anchor='end' fill='#1F2A30'>INCC-M (FGV)</text>
+<rect x='120' y='185' width='132.7' height='20' rx='4' fill='#0F7A9C'/>
+<text x='260.7' y='200' font-size='13' font-weight='600' fill='#1F2A30'>6,77%</text>
+<text x='112' y='245' font-size='13' text-anchor='end' fill='#1F2A30'>IGP-M (FGV)</text>
+<rect x='120' y='231' width='122.7' height='20' rx='4' fill='#0F7A9C'/>
+<text x='250.7' y='246' font-size='13' font-weight='600' fill='#1F2A30'>6,26%</text>
+<text x='112' y='291' font-size='13' text-anchor='end' fill='#1F2A30'>IPCA (IBGE)</text>
+<rect x='120' y='277' width='94.5' height='20' rx='4' fill='#0F7A9C'/>
+<text x='222.5' y='292' font-size='13' font-weight='600' fill='#1F2A30'>4,82%</text>
+</g>
+<text x='24' y='368' font-size='12' fill='#5B6770'>Fontes: FipeZap locação nov/2026; FGV (INCC-M e IGP-M,</text>
+<text x='24' y='382' font-size='12' fill='#5B6770'>nov/2026); IBGE (IPCA nov/2026).</text>
+</svg>

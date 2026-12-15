@@ -1,0 +1,24 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='372' viewBox='0 0 720 372' role='img' aria-label='Entre um inquilino e outro: a linha do tempo de uma reforma'>
+<rect width='720' height='372' fill='#fff'/>
+<style>text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}</style>
+<text x='24' y='34' font-size='18' font-weight='700' fill='#1F2A30'>Entre um inquilino e outro: a linha do tempo de uma reforma</text>
+<text x='24' y='56' font-size='13' fill='#5B6770'>Dias corridos, exemplo de um imóvel de até 30 m²</text>
+<g transform='translate(0,0)'>
+<text x='180' y='96' font-size='13' text-anchor='end' fill='#1F2A30'>Aviso ao inquilino</text>
+<rect x='190' y='84' width='67' height='20' rx='4' fill='#0F7A9C'/>
+<text x='190' y='120' font-size='12' fill='#5B6770'>30 dias · 30 dias (art. 46, Lei 8.245)</text>
+<text x='180' y='148' font-size='13' text-anchor='end' fill='#1F2A30'>Projeto e aprovação no</text>
+<text x='180' y='162' font-size='13' text-anchor='end' fill='#1F2A30'>prédio</text>
+<rect x='259' y='136' width='126' height='20' rx='4' fill='#0F7A9C'/>
+<text x='190' y='172' font-size='12' fill='#5B6770'>56 dias · 4 a 8 semanas + 1 a 4 semanas</text>
+<text x='180' y='200' font-size='13' text-anchor='end' fill='#1F2A30'>Obra (30 m²)</text>
+<rect x='387' y='188' width='198' height='20' rx='4' fill='#E07A2F'/>
+<text x='190' y='224' font-size='12' fill='#5B6770'>87 dias · 60 dias úteis ≈ 87 dias</text>
+<text x='180' y='252' font-size='13' text-anchor='end' fill='#1F2A30'>Anúncio e novo contrato</text>
+<rect x='587' y='240' width='101' height='20' rx='4' fill='#0F7A9C'/>
+<text x='190' y='276' font-size='12' fill='#5B6770'>45 dias · varia; 30 a 60 dias é comum</text>
+<text x='190' y='300' font-size='13' font-weight='600' fill='#1F2A30'>Total: cerca de 218 dias, 7 meses sem aluguel no exemplo</text>
+</g>
+<text x='24' y='338' font-size='12' fill='#5B6770'>Fonte: Lei 8.245/91; prazos de projeto e obra do contrato Bewild (60 dias úteis até 30 m²). Anúncio:</text>
+<text x='24' y='352' font-size='12' fill='#5B6770'>estimativa.</text>
+</svg>
