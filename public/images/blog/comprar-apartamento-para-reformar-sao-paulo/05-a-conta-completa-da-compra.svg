@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="542" viewBox="0 0 720 542" role="img" aria-label="A conta completa: imóvel, impostos, cartório e reforma">
+<style>text{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}</style>
+<rect width="720" height="542" fill="#FFFFFF"/>
+<text x="24" y="30" font-size="20" font-weight="700" fill="#374151">A conta completa: imóvel, impostos, cartório e reforma</text>
+<text x="24" y="54" font-size="12.5" fill="#6B7280">Simulação com o preço mediano de SP (R$ 12.290/m², FipeZap nov/2026), ITBI de 3%, escritura e</text>
+<text x="24" y="70" font-size="12.5" fill="#6B7280">registro de referência e a reforma completa mediana para a metragem.</text>
+<rect x="24" y="84" width="12" height="12" rx="2" fill="#0F7A9C"/>
+<text x="40" y="94" font-size="12" fill="#374151">Preço do imóvel</text>
+<rect x="153.0" y="84" width="12" height="12" rx="2" fill="#E07A2F"/>
+<text x="169.0" y="94" font-size="12" fill="#374151">ITBI</text>
+<rect x="209.4" y="84" width="12" height="12" rx="2" fill="#E5E7EB"/>
+<text x="225.4" y="94" font-size="12" fill="#374151">Escritura e registro</text>
+<rect x="371.4" y="84" width="12" height="12" rx="2" fill="#7FB8CB"/>
+<text x="387.4" y="94" font-size="12" fill="#374151">Reforma completa</text>
+<rect x="137.0" y="282.2" width="110.0" height="135.8" fill="#0F7A9C"/>
+<text x="192.0" y="354.1" font-size="11.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">R$ 467 mil</text>
+<rect x="137.0" y="278.2" width="110.0" height="4.1" fill="#E07A2F"/>
+<rect x="137.0" y="275.2" width="110.0" height="2.9" fill="#E5E7EB"/>
+<rect x="137.0" y="247.5" width="110.0" height="27.8" fill="#7FB8CB"/>
+<text x="192.0" y="265.3" font-size="11.5" font-weight="700" text-anchor="middle" fill="#374151">R$ 95 mil</text>
+<text x="192.0" y="239.5" font-size="13" font-weight="700" text-anchor="middle" fill="#374151">R$ 587 mil</text>
+<text x="192.0" y="434" font-size="12" text-anchor="middle" fill="#374151">38 m² novo, no</text>
+<text x="192.0" y="448" font-size="12" text-anchor="middle" fill="#374151">contrapiso</text>
+<rect x="473.0" y="203.6" width="110.0" height="214.4" fill="#0F7A9C"/>
+<text x="528.0" y="314.8" font-size="11.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">R$ 737 mil</text>
+<rect x="473.0" y="197.2" width="110.0" height="6.4" fill="#E07A2F"/>
+<rect x="473.0" y="194.3" width="110.0" height="2.9" fill="#E5E7EB"/>
+<rect x="473.0" y="150.1" width="110.0" height="44.1" fill="#7FB8CB"/>
+<text x="528.0" y="176.2" font-size="11.5" font-weight="700" text-anchor="middle" fill="#374151">R$ 152 mil</text>
+<text x="528.0" y="142.1" font-size="13" font-weight="700" text-anchor="middle" fill="#374151">R$ 921 mil</text>
+<text x="528.0" y="434" font-size="12" text-anchor="middle" fill="#374151">60 m² usado, 2</text>
+<text x="528.0" y="448" font-size="12" text-anchor="middle" fill="#374151">dormitórios</text>
+<text x="24" y="504" font-size="12" fill="#6B7280">Fontes: FipeZap venda nov/2026; Prefeitura de SP (ITBI 3%); cartorio.info, tabela 2026 (escritura R$ 6.240 +</text>
+<text x="24" y="518" font-size="12" fill="#6B7280">registro R$ 3.900, imóvel de R$ 500 mil); Índice Bewild nov/2026 (32–40 m²: R$ 95.459); reta de 198 contratos</text>
+<text x="24" y="532" font-size="12" fill="#6B7280">(60 m²: R$ 151.755). Valores em R$ mil.</text>
+</svg>

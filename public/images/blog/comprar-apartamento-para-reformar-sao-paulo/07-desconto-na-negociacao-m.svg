@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="326" viewBox="0 0 420 326" role="img" aria-label="O desconto que o vendedor dá não paga a reforma">
+<style>text{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}</style>
+<rect width="420" height="326" fill="#FFFFFF"/>
+<text x="24" y="30" font-size="17" font-weight="700" fill="#374151">O desconto que o vendedor dá não paga a</text>
+<text x="24" y="51" font-size="17" font-weight="700" fill="#374151">reforma</text>
+<text x="24" y="72" font-size="12.5" fill="#6B7280">Desconto obtido na compra de imóveis usados na capital</text>
+<text x="24" y="88" font-size="12.5" fill="#6B7280">(CRECI-SP, fev/2026). Em um imóvel de R$ 467 mil, 5% são R$</text>
+<text x="24" y="104" font-size="12.5" fill="#6B7280">23 mil; a reforma mediana de 38 m² é R$ 95 mil.</text>
+<text x="134" y="142" font-size="12.5" text-anchor="end" fill="#374151">Sem desconto</text>
+<rect x="142" y="128" width="131.3" height="20" rx="3" fill="#0F7A9C"/>
+<text x="279.3" y="142" font-size="12.5" font-weight="700" fill="#374151">39,8% das vendas</text>
+<text x="134" y="178" font-size="12.5" text-anchor="end" fill="#374151">Até 5% de desconto</text>
+<rect x="142" y="164" width="143.2" height="20" rx="3" fill="#E07A2F"/>
+<text x="291.2" y="178" font-size="12.5" font-weight="700" fill="#374151">43,4% das vendas</text>
+<text x="134" y="214" font-size="12.5" text-anchor="end" fill="#374151">6% a 10%</text>
+<rect x="142" y="200" width="46.9" height="20" rx="3" fill="#0F7A9C"/>
+<text x="194.9" y="214" font-size="12.5" font-weight="700" fill="#374151">14,2% das vendas</text>
+<text x="134" y="250" font-size="12.5" text-anchor="end" fill="#374151">Acima de 10%</text>
+<rect x="142" y="236" width="8.6" height="20" rx="3" fill="#0F7A9C"/>
+<text x="156.6" y="250" font-size="12.5" font-weight="700" fill="#374151">2,6% das vendas</text>
+<text x="24" y="288" font-size="12" fill="#6B7280">Fonte: CRECI-SP, pesquisa do mercado imobiliário da capital,</text>
+<text x="24" y="302" font-size="12" fill="#6B7280">fevereiro de 2026 (imóveis usados vendidos). Simulação:</text>
+<text x="24" y="316" font-size="12" fill="#6B7280">FipeZap SP nov/2026 e Índice Bewild nov/2026.</text>
+</svg>
