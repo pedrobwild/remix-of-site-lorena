@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="380" viewBox="0 0 420 380" role="img">
+<style>text{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;fill:#1F2A30}</style>
+<rect width="420" height="380" fill="#fff"/>
+<text x="16" y="26" font-size="15" font-weight="700">Quanto sobra por mês, por modelo</text>
+<text x="16" y="46" font-size="12" fill="#5B6B73">Receita menos custos do dono · premissas declaradas no texto</text>
+<text x="142" y="86" font-size="12" text-anchor="end">SS gestão própria</text>
+<rect x="150" y="70" width="161" height="24" fill="#E07A2F" rx="3"/><text x="317" y="87" font-size="12" font-weight="600">R$ 3.138/mês</text>
+<text x="142" y="128" font-size="12" text-anchor="end">SS com gestora</text>
+<rect x="150" y="112" width="112" height="24" fill="#E07A2F" rx="3"/><text x="268" y="129" font-size="12" font-weight="600">R$ 2.184/mês</text>
+<text x="142" y="170" font-size="12" text-anchor="end">Locação mobiliada</text>
+<rect x="150" y="154" width="91" height="24" fill="#0E7490" rx="3"/><text x="247" y="171" font-size="12" font-weight="600">R$ 1.764/mês</text>
+<text x="142" y="212" font-size="12" text-anchor="end">Aluguel FipeZap bruto</text>
+<rect x="150" y="196" width="92" height="24" fill="#8A9BA3" rx="3"/><text x="248" y="213" font-size="12" font-weight="600">R$ 1.781/mês</text>
+<text x="16" y="292" font-size="11" fill="#5B6B73">Short stay: diária R$ 265 × 60% de ocupação = R$ 4.770 brutos (Radar</text>
+<text x="16" y="305" font-size="11" fill="#5B6B73">Bewild nov/26), menos plataforma 3%, reposição 5%, condomínio+IPTU</text>
+<text x="16" y="318" font-size="11" fill="#5B6B73">R$ 800 e contas R$ 450. Locação: 6,69% a.a. (FipeZap nov/26) +20%</text>
+<text x="16" y="331" font-size="11" fill="#5B6B73">mobiliado, 1 mês vago, 10% de administração.</text>
+<text x="16" y="357" font-size="11" fill="#5B6B73">Fontes: Radar Bewild nov/26; FipeZap nov/26; QuintoAndar fev/26. Não é</text>
+<text x="16" y="370" font-size="11" fill="#5B6B73">promessa de renda</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="330" viewBox="0 0 420 330" role="img">
+<style>text{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;fill:#1F2A30}</style>
+<rect width="420" height="330" fill="#fff"/>
+<text x="16" y="26" font-size="15" font-weight="700">Short stay: ocupação × diária</text>
+<text x="16" y="46" font-size="12" fill="#5B6B73">% ao ano sobre R$ 399.663 · célula central = Radar SP nov/26</text>
+<text x="142" y="80" font-size="12" text-anchor="middle" font-weight="600">diária R$ 230</text>
+<text x="247" y="80" font-size="12" text-anchor="middle" font-weight="600">diária R$ 265</text>
+<text x="352" y="80" font-size="12" text-anchor="middle" font-weight="600">diária R$ 300</text>
+<text x="82" y="116" font-size="12" text-anchor="end" font-weight="600">50% ocup.</text>
+<rect x="91" y="91" width="103" height="42" fill="rgb(207,225,231)" rx="3"/>
+<text x="142" y="117" font-size="13" text-anchor="middle" font-weight="700" fill="#1F2A30">3,7%</text>
+<rect x="196" y="91" width="103" height="42" fill="rgb(178,209,218)" rx="3"/>
+<text x="247" y="117" font-size="13" text-anchor="middle" font-weight="700" fill="#1F2A30">4,8%</text>
+<rect x="300" y="91" width="103" height="42" fill="rgb(146,191,204)" rx="3"/>
+<text x="352" y="117" font-size="13" text-anchor="middle" font-weight="700" fill="#1F2A30">6,0%</text>
+<text x="82" y="160" font-size="12" text-anchor="end" font-weight="600">60% ocup.</text>
+<rect x="91" y="135" width="103" height="42" fill="rgb(167,203,213)" rx="3"/>
+<text x="142" y="161" font-size="13" text-anchor="middle" font-weight="700" fill="#1F2A30">5,2%</text>
+<rect x="196" y="135" width="103" height="42" fill="rgb(130,182,196)" rx="3"/>
+<text x="247" y="161" font-size="13" text-anchor="middle" font-weight="700" fill="#1F2A30">6,6%</text>
+<rect x="300" y="135" width="103" height="42" fill="rgb(96,162,181)" rx="3"/>
+<text x="352" y="161" font-size="13" text-anchor="middle" font-weight="700" fill="#fff">7,9%</text>
+<text x="82" y="204" font-size="12" text-anchor="end" font-weight="600">70% ocup.</text>
+<rect x="91" y="179" width="103" height="42" fill="rgb(127,180,195)" rx="3"/>
+<text x="142" y="205" font-size="13" text-anchor="middle" font-weight="700" fill="#1F2A30">6,7%</text>
+<rect x="196" y="179" width="103" height="42" fill="rgb(85,156,176)" rx="3"/>
+<text x="247" y="205" font-size="13" text-anchor="middle" font-weight="700" fill="#fff">8,3%</text>
+<rect x="300" y="179" width="103" height="42" fill="rgb(43,132,157)" rx="3"/>
+<text x="352" y="205" font-size="13" text-anchor="middle" font-weight="700" fill="#fff">9,9%</text>
+<text x="16" y="268" font-size="11" fill="#5B6B73">Mesmas premissas do gráfico anterior (gestora 20%, plataforma 3%,</text>
+<text x="16" y="281" font-size="11" fill="#5B6B73">reposição 5%, R$ 1.250 fixos/mês). CDI líquido: 11,6%.</text>
+<text x="16" y="307" font-size="11" fill="#5B6B73">Fontes: Radar Bewild nov/26 (diária e ocupação de SP); cálculo Bewild.</text>
+<text x="16" y="320" font-size="11" fill="#5B6B73">Cenário, não previsão</text>
+</svg>
