@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" role="img">
+<style>text{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;fill:#1F2A30}</style>
+<rect width="720" height="340" fill="#fff"/>
+<text x="16" y="26" font-size="16" font-weight="700">Quanto custa a reforma completa, por metragem</text>
+<text x="16" y="46" font-size="12" fill="#5B6B73">Índice Bewild nov/2026 · 585 orçamentos · mediana por faixa</text>
+<rect x="72" y="150" width="65" height="100" fill="#0E7490" rx="3"/>
+<text x="104" y="144" font-size="12" text-anchor="middle" font-weight="600">R$ 67 mil</text>
+<text x="104" y="266" font-size="12" text-anchor="middle">Até 20 m²</text>
+<text x="104" y="281" font-size="11" text-anchor="middle" fill="#5B6B73">3.825/m²</text>
+<text x="104" y="295" font-size="11" text-anchor="middle" fill="#5B6B73">n=42</text>
+<rect x="181" y="146" width="65" height="104" fill="#0E7490" rx="3"/>
+<text x="214" y="140" font-size="12" text-anchor="middle" font-weight="600">R$ 69 mil</text>
+<text x="214" y="266" font-size="12" text-anchor="middle">20–24 m²</text>
+<text x="214" y="281" font-size="11" text-anchor="middle" fill="#5B6B73">3.056/m²</text>
+<text x="214" y="295" font-size="11" text-anchor="middle" fill="#5B6B73">n=64</text>
+<rect x="290" y="144" width="65" height="106" fill="#E07A2F" rx="3"/>
+<text x="322" y="138" font-size="12" text-anchor="middle" font-weight="600">R$ 71 mil</text>
+<text x="322" y="266" font-size="12" text-anchor="middle">24–28 m²</text>
+<text x="322" y="281" font-size="11" text-anchor="middle" fill="#5B6B73">2.802/m²</text>
+<text x="322" y="295" font-size="11" text-anchor="middle" fill="#5B6B73">n=241</text>
+<rect x="399" y="137" width="65" height="113" fill="#0E7490" rx="3"/>
+<text x="432" y="131" font-size="12" text-anchor="middle" font-weight="600">R$ 76 mil</text>
+<text x="432" y="266" font-size="12" text-anchor="middle">28–32 m²</text>
+<text x="432" y="281" font-size="11" text-anchor="middle" fill="#5B6B73">2.594/m²</text>
+<text x="432" y="295" font-size="11" text-anchor="middle" fill="#5B6B73">n=107</text>
+<rect x="508" y="107" width="65" height="143" fill="#0E7490" rx="3"/>
+<text x="540" y="101" font-size="12" text-anchor="middle" font-weight="600">R$ 95 mil</text>
+<text x="540" y="266" font-size="12" text-anchor="middle">32–40 m²</text>
+<text x="540" y="281" font-size="11" text-anchor="middle" fill="#5B6B73">2.550/m²</text>
+<text x="540" y="295" font-size="11" text-anchor="middle" fill="#5B6B73">n=109</text>
+<rect x="617" y="85" width="65" height="165" fill="#0E7490" rx="3"/>
+<text x="650" y="79" font-size="12" text-anchor="middle" font-weight="600">R$ 110 mil</text>
+<text x="650" y="266" font-size="12" text-anchor="middle">40–45 m²</text>
+<text x="650" y="281" font-size="11" text-anchor="middle" fill="#5B6B73">2.649/m²</text>
+<text x="650" y="295" font-size="11" text-anchor="middle" fill="#5B6B73">n=22</text>
+<line x1="50" y1="250" x2="704" y2="250" stroke="#C9D3D8"/>
+<text x="16" y="317" font-size="11" fill="#5B6B73">Fonte: Índice Bewild de custo de reforma, edição nov/2026 (orçamentos de reforma completa, SP). Em laranja: faixa do exemplo</text>
+<text x="16" y="330" font-size="11" fill="#5B6B73">(26 m²)</text>
+</svg>

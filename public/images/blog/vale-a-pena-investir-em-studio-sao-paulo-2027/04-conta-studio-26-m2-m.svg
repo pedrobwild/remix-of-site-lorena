@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" role="img">
+<style>text{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;fill:#1F2A30}</style>
+<rect width="420" height="300" fill="#fff"/>
+<text x="16" y="26" font-size="15" font-weight="700">Montar um studio de 26 m² para alugar</text>
+<text x="16" y="46" font-size="12" fill="#5B6B73">Compra + ITBI + reforma completa = R$ 399.663 (premissas no…</text>
+<rect x="16" y="80" width="308" height="44" fill="#0E7490" rx="3"/>
+<text x="171" y="107" font-size="12" text-anchor="middle" fill="#fff" font-weight="600">R$ 320 mil</text>
+<rect x="326" y="80" width="7" height="44" fill="#8A9BA3" rx="3"/>
+<rect x="336" y="80" width="66" height="44" fill="#E07A2F" rx="3"/>
+<text x="370" y="107" font-size="12" text-anchor="middle" fill="#fff" font-weight="600">R$ 71 mil</text>
+<rect x="16" y="143" width="10" height="10" fill="#0E7490" rx="2"/><text x="30" y="152" font-size="12">Compra (FipeZap SP nov/26: R$ 12.290/m²) — R$ 319.540 (80%)</text>
+<rect x="16" y="161" width="10" height="10" fill="#8A9BA3" rx="2"/><text x="30" y="170" font-size="12">ITBI 3% — R$ 9.586 (2%)</text>
+<rect x="16" y="179" width="10" height="10" fill="#E07A2F" rx="2"/><text x="30" y="188" font-size="12">Reforma completa (Índice nov/26, 24–28 m²) — R$ 70.537 (18%)</text>
+<text x="16" y="277" font-size="11" fill="#5B6B73">Fontes: FipeZap venda nov/26 (média SP), Prefeitura SP (ITBI 3%),</text>
+<text x="16" y="290" font-size="11" fill="#5B6B73">Índice Bewild nov/26. Sem escritura, registro e mobília extra</text>
+</svg>

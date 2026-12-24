@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img">
+<style>text{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;fill:#1F2A30}</style>
+<rect width="720" height="360" fill="#fff"/>
+<text x="16" y="26" font-size="16" font-weight="700">Quem pede reforma de studio e apartamento à Bewild, por mês</text>
+<text x="16" y="46" font-size="12" fill="#5B6B73">329 pedidos do site, 08/09 a 24/12/2026 · % dos pedidos do mês</text>
+<rect x="91" y="218.3" width="100" height="30.7" fill="#E07A2F" rx="2"/>
+<text x="140" y="238" font-size="12" text-anchor="middle" fill="#fff" font-weight="600">18%</text>
+<rect x="91" y="201.9" width="100" height="14.4" fill="#F2A76A" rx="2"/>
+<rect x="91" y="185.5" width="100" height="14.4" fill="#F8CDA6" rx="2"/>
+<rect x="91" y="79.2" width="100" height="104.4" fill="#0E7490" rx="2"/>
+<text x="140" y="135" font-size="12" text-anchor="middle" fill="#fff" font-weight="600">59%</text>
+<rect x="91" y="71.0" width="100" height="6.2" fill="#C9D3D8" rx="2"/>
+<text x="140" y="268" font-size="12" text-anchor="middle">set/26*</text>
+<text x="140" y="284" font-size="11" text-anchor="middle" fill="#5B6B73">n = 22</text>
+<text x="140" y="62" font-size="12" text-anchor="middle" fill="#E07A2F" font-weight="700">inv. 36%</text>
+<rect x="252" y="223.2" width="100" height="25.8" fill="#E07A2F" rx="2"/>
+<text x="302" y="240" font-size="12" text-anchor="middle" fill="#fff" font-weight="600">15%</text>
+<rect x="252" y="206.5" width="100" height="14.7" fill="#F2A76A" rx="2"/>
+<rect x="252" y="189.8" width="100" height="14.7" fill="#F8CDA6" rx="2"/>
+<rect x="252" y="76.6" width="100" height="111.2" fill="#0E7490" rx="2"/>
+<text x="302" y="136" font-size="12" text-anchor="middle" fill="#fff" font-weight="600">63%</text>
+<rect x="252" y="71.0" width="100" height="3.6" fill="#C9D3D8" rx="2"/>
+<text x="302" y="268" font-size="12" text-anchor="middle">out/26</text>
+<text x="302" y="284" font-size="11" text-anchor="middle" fill="#5B6B73">n = 97</text>
+<text x="302" y="62" font-size="12" text-anchor="middle" fill="#E07A2F" font-weight="700">inv. 34%</text>
+<rect x="413" y="208.6" width="100" height="40.4" fill="#E07A2F" rx="2"/>
+<text x="462" y="233" font-size="12" text-anchor="middle" fill="#fff" font-weight="600">24%</text>
+<rect x="413" y="178.6" width="100" height="28.0" fill="#F2A76A" rx="2"/>
+<rect x="413" y="166.3" width="100" height="10.4" fill="#F8CDA6" rx="2"/>
+<rect x="413" y="79.8" width="100" height="84.5" fill="#0E7490" rx="2"/>
+<text x="462" y="126" font-size="12" text-anchor="middle" fill="#fff" font-weight="600">48%</text>
+<rect x="413" y="71.0" width="100" height="6.8" fill="#C9D3D8" rx="2"/>
+<text x="462" y="268" font-size="12" text-anchor="middle">nov/26</text>
+<text x="462" y="284" font-size="11" text-anchor="middle" fill="#5B6B73">n = 102</text>
+<text x="462" y="62" font-size="12" text-anchor="middle" fill="#E07A2F" font-weight="700">inv. 47%</text>
+<rect x="574" y="206.0" width="100" height="43.0" fill="#E07A2F" rx="2"/>
+<text x="624" y="232" font-size="12" text-anchor="middle" fill="#fff" font-weight="600">25%</text>
+<rect x="574" y="182.7" width="100" height="21.3" fill="#F2A76A" rx="2"/>
+<rect x="574" y="159.3" width="100" height="21.3" fill="#F8CDA6" rx="2"/>
+<rect x="574" y="82.7" width="100" height="74.7" fill="#0E7490" rx="2"/>
+<text x="624" y="124" font-size="12" text-anchor="middle" fill="#fff" font-weight="600">43%</text>
+<rect x="574" y="71.0" width="100" height="9.7" fill="#C9D3D8" rx="2"/>
+<text x="624" y="268" font-size="12" text-anchor="middle">dez/26*</text>
+<text x="624" y="284" font-size="11" text-anchor="middle" fill="#5B6B73">n = 108</text>
+<text x="624" y="62" font-size="12" text-anchor="middle" fill="#E07A2F" font-weight="700">inv. 51%</text>
+<rect x="16" y="301" width="10" height="10" fill="#E07A2F" rx="2"/><text x="30" y="310" font-size="11">Short stay</text>
+<rect x="105.0" y="301" width="10" height="10" fill="#F2A76A" rx="2"/><text x="119.0" y="310" font-size="11">Locação tradicional</text>
+<rect x="250.7" y="301" width="10" height="10" fill="#F8CDA6" rx="2"/><text x="264.7" y="310" font-size="11">Uso misto</text>
+<rect x="333.4" y="301" width="10" height="10" fill="#0E7490" rx="2"/><text x="347.4" y="310" font-size="11">Moradia</text>
+<rect x="403.5" y="301" width="10" height="10" fill="#C9D3D8" rx="2"/><text x="417.5" y="310" font-size="11">Ainda avaliando</text>
+<text x="16" y="337" font-size="11" fill="#5B6B73">Fonte: formulário de orçamento bewild.com.br (agregado). *set/26 a partir de 08/09; dez/26 até 24/12. inv. = short stay +</text>
+<text x="16" y="350" font-size="11" fill="#5B6B73">locação + uso misto</text>
+</svg>
