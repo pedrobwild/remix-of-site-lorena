@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="421" viewBox="0 0 720 421" role="img">
+<style>text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1D2B32}.t{font-size:16px;font-weight:700}.s{font-size:12px;fill:#6B7B83}.l{font-size:12px}.v{font-size:12px;font-weight:700}</style>
+<rect width="720" height="421" fill="#fff"/>
+<text x="16" y="26" class="t">Quantos m² de reforma completa cada orçamento compra</text>
+<text x="16" y="46" class="s">Duas retas da Bewild: 198 contratos (OLS) e regra de bolso do Índice (446 orçamentos)</text>
+<line x1="60" y1="362" x2="700" y2="362" stroke="#D9DEE1"/>
+<text x="54" y="366" class="s" text-anchor="end">0 m²</text>
+<line x1="60" y1="293" x2="700" y2="293" stroke="#D9DEE1"/>
+<text x="54" y="297" class="s" text-anchor="end">38 m²</text>
+<line x1="60" y1="224" x2="700" y2="224" stroke="#D9DEE1"/>
+<text x="54" y="228" class="s" text-anchor="end">75 m²</text>
+<line x1="60" y1="156" x2="700" y2="156" stroke="#D9DEE1"/>
+<text x="54" y="160" class="s" text-anchor="end">112 m²</text>
+<line x1="60" y1="87" x2="700" y2="87" stroke="#D9DEE1"/>
+<text x="54" y="91" class="s" text-anchor="end">150 m²</text>
+<rect x="84" y="334" width="37" height="28" rx="3" fill="#1F4E5F"/>
+<text x="102" y="330" class="v" text-anchor="middle" font-size="12">15</text>
+<rect x="124" y="342" width="37" height="20" rx="3" fill="#E8792B"/>
+<text x="142" y="337" class="v" text-anchor="middle" font-size="12">11</text>
+<text x="124" y="378" class="l" text-anchor="middle" font-size="12">R$ 50 mil</text>
+<rect x="212" y="314" width="37" height="48" rx="3" fill="#1F4E5F"/>
+<text x="230" y="309" class="v" text-anchor="middle" font-size="12">26</text>
+<rect x="252" y="311" width="37" height="51" rx="3" fill="#E8792B"/>
+<text x="270" y="306" class="v" text-anchor="middle" font-size="12">28</text>
+<text x="252" y="378" class="l" text-anchor="middle" font-size="12">R$ 75 mil</text>
+<rect x="340" y="294" width="37" height="68" rx="3" fill="#1F4E5F"/>
+<text x="358" y="289" class="v" text-anchor="middle" font-size="12">37</text>
+<rect x="380" y="281" width="37" height="81" rx="3" fill="#E8792B"/>
+<text x="398" y="276" class="v" text-anchor="middle" font-size="12">44</text>
+<text x="380" y="378" class="l" text-anchor="middle" font-size="12">R$ 100 mil</text>
+<rect x="468" y="254" width="37" height="108" rx="3" fill="#1F4E5F"/>
+<text x="486" y="249" class="v" text-anchor="middle" font-size="12">59</text>
+<rect x="508" y="221" width="37" height="141" rx="3" fill="#E8792B"/>
+<text x="526" y="216" class="v" text-anchor="middle" font-size="12">77</text>
+<text x="508" y="378" class="l" text-anchor="middle" font-size="12">R$ 150 mil</text>
+<rect x="596" y="212" width="37" height="150" rx="3" fill="#1F4E5F"/>
+<text x="614" y="207" class="v" text-anchor="middle" font-size="12">82</text>
+<rect x="636" y="160" width="37" height="202" rx="3" fill="#E8792B"/>
+<text x="654" y="155" class="v" text-anchor="middle" font-size="12">110</text>
+<text x="636" y="378" class="l" text-anchor="middle" font-size="12">R$ 200 mil</text>
+<rect x="60" y="67" width="12" height="12" rx="2" fill="#1F4E5F"/>
+<text x="76" y="78" class="s">Reta dos 198 contratos</text>
+<rect x="235.0" y="67" width="12" height="12" rx="2" fill="#E8792B"/>
+<text x="251.0" y="78" class="s">Regra de bolso do Índice</text>
+<text x="16" y="411" class="s">Fonte: Bewild; estimativas, não orçamento. Acima de 45 m² é extrapolação.</text>
+</svg>

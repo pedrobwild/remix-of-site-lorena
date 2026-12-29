@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="307" viewBox="0 0 720 307" role="img">
+<style>text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1D2B32}.t{font-size:16px;font-weight:700}.s{font-size:12px;fill:#6B7B83}.l{font-size:12px}.v{font-size:12px;font-weight:700}</style>
+<rect width="720" height="307" fill="#fff"/>
+<text x="16" y="26" class="t">341 pedidos de orçamento no site por metragem</text>
+<text x="16" y="46" class="s">08/09 a 29/12/2026 · % dos pedidos com metragem e objetivo informados</text>
+<text x="192" y="90" class="l" text-anchor="end">Até 30 m²</text>
+<rect x="200" y="75" width="410" height="22" rx="3" fill="#E8792B"/>
+<text x="616" y="90" class="v">41,3%</text>
+<text x="192" y="124" class="l" text-anchor="end">31–45 m²</text>
+<rect x="200" y="109" width="349" height="22" rx="3" fill="#1F4E5F"/>
+<text x="555" y="124" class="v">35,2%</text>
+<text x="192" y="158" class="l" text-anchor="end">46–60 m²</text>
+<rect x="200" y="143" width="75" height="22" rx="3" fill="#1F4E5F"/>
+<text x="281" y="158" class="v">7,6%</text>
+<text x="192" y="192" class="l" text-anchor="end">61–80 m²</text>
+<rect x="200" y="177" width="65" height="22" rx="3" fill="#1F4E5F"/>
+<text x="271" y="192" class="v">6,5%</text>
+<text x="192" y="226" class="l" text-anchor="end">81–120 m²</text>
+<rect x="200" y="211" width="69" height="22" rx="3" fill="#1F4E5F"/>
+<text x="275" y="226" class="v">7,0%</text>
+<text x="192" y="260" class="l" text-anchor="end">Acima de 120 m²</text>
+<rect x="200" y="245" width="23" height="22" rx="3" fill="#1F4E5F"/>
+<text x="229" y="260" class="v">2,3%</text>
+<text x="16" y="297" class="s">Fonte: formulário de orçamento bewild.com.br (agregado, sem dado pessoal), 29/12/2026</text>
+</svg>
