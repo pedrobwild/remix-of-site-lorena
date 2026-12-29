@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="338" viewBox="0 0 420 338" role="img">
+<style>text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1D2B32}.t{font-size:14px;font-weight:700}.s{font-size:12px;fill:#6B7B83}.l{font-size:12px}.v{font-size:12px;font-weight:700}</style>
+<rect width="420" height="338" fill="#fff"/>
+<text x="16" y="26" class="t">585 orçamentos do Índice Bewild por</text>
+<text x="16" y="44" class="t">faixa de valor</text>
+<text x="16" y="62" class="s">Edição nov/2026 · % dos orçamentos de reforma completa até</text>
+<text x="16" y="77" class="s">45 m²</text>
+<text x="142" y="121" class="l" text-anchor="end">Até R$ 65 mil</text>
+<rect x="150" y="106" width="126" height="22" rx="3" fill="#1F4E5F"/>
+<text x="282" y="121" class="v">23,4%</text>
+<text x="142" y="159" class="l" text-anchor="end">R$ 65–75 mil</text>
+<rect x="150" y="144" width="160" height="22" rx="3" fill="#E8792B"/>
+<text x="316" y="159" class="v">29,7%</text>
+<text x="142" y="197" class="l" text-anchor="end">R$ 75–90 mil</text>
+<rect x="150" y="182" width="126" height="22" rx="3" fill="#1F4E5F"/>
+<text x="282" y="197" class="v">23,4%</text>
+<text x="142" y="235" class="l" text-anchor="end">R$ 90–120 mil</text>
+<rect x="150" y="220" width="92" height="22" rx="3" fill="#1F4E5F"/>
+<text x="248" y="235" class="v">17,1%</text>
+<text x="142" y="267" class="l" text-anchor="end">Acima de R$ 120</text>
+<text x="142" y="280" class="l" text-anchor="end">mil</text>
+<rect x="150" y="258" width="34" height="22" rx="3" fill="#1F4E5F"/>
+<text x="190" y="273" class="v">6,3%</text>
+<text x="16" y="314" class="s">Fonte: Índice Bewild de custo de reforma, nov/2026</text>
+<text x="16" y="328" class="s">(bewild.com.br/indice-de-custo-de-reforma)</text>
+</svg>
